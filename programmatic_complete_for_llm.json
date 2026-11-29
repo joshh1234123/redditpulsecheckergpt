@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-11-29T08:11:59.103647+00:00",
-    "total_posts": 2164,
-    "total_comments": 10665
+    "scrape_date": "2026-11-29T17:03:14.955436+00:00",
+    "total_posts": 2165,
+    "total_comments": 10672
   },
   "discussions": [
     {
@@ -95649,6 +95649,63 @@
       "over_18": false,
       "link_flair_text": null,
       "comments": []
+    },
+    {
+      "id": "1y8hdwe",
+      "title": "Agentic Media buying",
+      "author": "Far-Possession-7314",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y8hdwe/agentic_media_buying/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y8hdwe/agentic_media_buying/",
+      "created_utc": 1795966306.0,
+      "content": "Hey all,\n\nI've got around $500K of advertiser budget that I want to spend through agentic buying. I've looked at PubMatic's AgenticOS, but before I commit I want to know where else I can run it.\n\nThe channels are CTV, mobile and web, for both display and video.\n\nWhat I'm looking for:\n\nWhich platforms can I spend through with agents today? I mean live and taking real budget, not a pilot or a demo.\n\nAre there options outside AdCP? I'm thinking of proprietary agent-to-agent setups, MCP integrations, or anything else that's actually running.\n\nIf you've spent through any of these, how did it compare to a regular DSP? I care about performance, transparency and how much control you have over the spend.",
+      "num_comments": 7,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "azdak",
+          "body": "I use ai to do a whole lot of things but I can’t imagine trusting it to control a spend directly. If it screws up and misspends, there is no getting that back, and nobody to fire but the person managing the agent.",
+          "score": 5,
+          "created_utc": 1795966898.0
+        },
+        {
+          "author": "Fearless_Parking_436",
+          "body": "What do you mean by “agentic media buying”?",
+          "score": 4,
+          "created_utc": 1795967040.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "No way you are going to be able to spend that much in agentic buying right now. Most publishers aren’t even setup for that yet. ",
+          "score": 4,
+          "created_utc": 1795968152.0
+        },
+        {
+          "author": "fieldgrass",
+          "body": "MCP connectors for curating your targeting  are a good place to start if you have an enterprise Claude or other AI - it gives you a bit more line of sight / control vs handing that kind of budget over to an “agentic” company.\n\nThe reality today is most “agentic” solutions are still in the very very early days, there’s quite a bit of marketing puffery in what gets described as agentic. Tread carefully. If you’re an AdCP member there’s a directory of folks who can help separate the BS from the semi-legitimate, but imo in today’s tech that’s too high of a budget to turn over if you don’t actually know what you’re looking at.\n\nYou need buyer and seller agents for a full buy like you’re describing, so this isn’t as simple as cutting an IO to a single entity to do it properly. You may find something to satisfy the higher ups through a “unified buyer platform” offering like Nexxen’s, or by just having an agentic targeting solution appended to a prog buy. Start with known companies doing MCP announcements so you can experiment for mostly free before risking those dollars on BS.",
+          "score": 3,
+          "created_utc": 1795967594.0
+        },
+        {
+          "author": "describe_one",
+          "body": "Chat GPT, Magnite, and Zeta Global are all other options. ",
+          "score": 2,
+          "created_utc": 1795967094.0
+        },
+        {
+          "author": "spohnat",
+          "body": "[https://pubx.ai](https://pubx.ai)",
+          "score": 0,
+          "created_utc": 1795970573.0
+        },
+        {
+          "author": "hdiggyh",
+          "body": "Yahoo DSP ",
+          "score": 0,
+          "created_utc": 1795970634.0
+        }
+      ]
     }
   ]
 }

@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1wwrhtl",
-      "title": "Programmatic Growth",
-      "author": "Fragrant_Service_855",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1wwrhtl/programmatic_growth/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1wwrhtl/programmatic_growth/",
-      "created_utc": 1791045079.0,
-      "content": "Layoffs, client losses news and hike+bonus cuts....in almost all agencies...Is this temporary or will it back with massive comeback ...what's happening in our industry and about our future as Agency ppl....",
-      "num_comments": 5,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1wxbxlu",
       "title": "Been at Publicis since 2022 — good increments earlier, but now feeling stuck. What would you do?",
       "author": "Yogson6124",
@@ -1302,6 +1289,19 @@
       "created_utc": 1795736441.0,
       "content": "",
       "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1y8hdwe",
+      "title": "Agentic Media buying",
+      "author": "Far-Possession-7314",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y8hdwe/agentic_media_buying/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y8hdwe/agentic_media_buying/",
+      "created_utc": 1795966306.0,
+      "content": "Hey all,\n\nI've got around $500K of advertiser budget that I want to spend through agentic buying. I've looked at PubMatic's AgenticOS, but before I commit I want to know where else I can run it.\n\nThe channels are CTV, mobile and web, for both display and video.\n\nWhat I'm looking for:\n\nWhich platforms can I spend through with agents today? I mean live and taking real budget, not a pilot or a demo.\n\nAre there options outside AdCP? I'm thinking of proprietary agent-to-agent setups, MCP integrations, or anything else that's actually running.\n\nIf you've spent through any of these, how did it compare to a regular DSP? I care about performance, transparency and how much control you have over the spend.",
+      "num_comments": 7,
       "over_18": false,
       "link_flair_text": null
     }
