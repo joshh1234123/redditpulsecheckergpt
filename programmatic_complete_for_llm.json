@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-11-30T15:55:54.051392+00:00",
-    "total_posts": 2165,
-    "total_comments": 10672
+    "scrape_date": "2026-12-01T06:21:14.114561+00:00",
+    "total_posts": 2167,
+    "total_comments": 10696
   },
   "discussions": [
     {
@@ -95704,6 +95704,180 @@
           "body": "Yahoo DSP ",
           "score": 0,
           "created_utc": 1795970634.0
+        }
+      ]
+    },
+    {
+      "id": "1y9c9dg",
+      "title": "DSP minimum spends make no sense for agencies with seasonal clients",
+      "author": "Flat-Cherry-3109",
+      "score": 9,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y9c9dg/dsp_minimum_spends_make_no_sense_for_agencies/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y9c9dg/dsp_minimum_spends_make_no_sense_for_agencies/",
+      "created_utc": 1796055596.0,
+      "content": "What happens when half your clients pause their campaigns for a month?\n\nSome DSPs expect consistent spending just to maintain access. Which is fine for large agencies, but pretty inconvenient when you're managing a mix of seasonal businesses and smaller accounts.\n\nDo agencies just eat the minimum spend during quiet months? Or are there platforms where you can pause everything and pick up again without having to renegotiate access?",
+      "num_comments": 15,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "EarthPrimer",
+          "body": "This sounds like more of a business problem. \n\nIf there isn’t enough client spend to justify your own DSP seat, don’t run programmatic. Or work with a partner who will let you use their DSP seat for a fee",
+          "score": 17,
+          "created_utc": 1796056231.0
+        },
+        {
+          "author": "travislusk",
+          "body": "Might be a better candidate for a managed service provider like MiQ or Zeta.",
+          "score": 6,
+          "created_utc": 1796057761.0
+        },
+        {
+          "author": "butchlugrod",
+          "body": "This was a major concern when I worked at an agency that served primarily political clients. During an election year, we could generally count on hitting the annual minimums with our DSPs (Adobe, Basis), but it could get dicey the following year when political activity was minimal. Having a diverse spectrum of clients is key for having predictable revenue. \n\nToday though you have a decent selection of DSPs who are pretty flexible in that regard (StackAdapt, Yahoo, various resellers.) You just need to diagram what capabilities/inventor you need, and what fees/margins are tolerable in the end (for both you and your clients.) ",
+          "score": 2,
+          "created_utc": 1796062073.0
+        },
+        {
+          "author": "huntsty",
+          "body": "Look at StackAdapt. ",
+          "score": 2,
+          "created_utc": 1796098646.0
+        },
+        {
+          "author": "tobias10",
+          "body": "Agreed",
+          "score": 1,
+          "created_utc": 1796055713.0
+        },
+        {
+          "author": "Traditional_South297",
+          "body": "You should be able to negotiate based on annual spend versus monthly ",
+          "score": 1,
+          "created_utc": 1796073340.0
+        },
+        {
+          "author": "Decent-Ad3972",
+          "body": "We transition to direct buys. If brands are seasonal and are unable to hit the minimums we don’t recommend programmatic as this will only take away more from the brands already limited budget in fees. ",
+          "score": 1,
+          "created_utc": 1796074362.0
+        },
+        {
+          "author": "cuteman",
+          "body": "Er... Most agreements that require minimums I have seen have been annual, not monthly.\n\nThat being said it sounds like your volume may not be where it needs to be for longer term contracts.\n\nHave you tried a smaller DSP or an agency reseller who won't have the same requirements?\n\nWe're able to hit TTD minimums easily but we still see better performance from our prior agency reseller and are moving all of our budgets back to them anyway because of performance, ease of set-up, in house talent thresholds, etc. plus they get better media pricing even with their mark up it usually beats ours and we are mid six to seven figures a month.",
+          "score": 1,
+          "created_utc": 1796084957.0
+        },
+        {
+          "author": "hdiggyh",
+          "body": "Yahoo dsp - no minimums",
+          "score": 1,
+          "created_utc": 1796055851.0
+        },
+        {
+          "author": "Tet-Love-Throwaway",
+          "body": "Which DSPs actually do this?  I've worked at two of the major DSPs, I have never seen them boot a client for low spend.  Your service model may change from a staffing/personnel perspective, but you don't lose access to the platform.",
+          "score": 0,
+          "created_utc": 1796060898.0
+        },
+        {
+          "author": "gravenbirdman",
+          "body": "Meta doesn't need minimums. Google doesn't need minimums.\n\nIf a DSP's demanding minimums in 2026 that's a symptom of inefficient internal processes - wasted spend not going to media.",
+          "score": 0,
+          "created_utc": 1796078718.0
+        },
+        {
+          "author": "Ballytrea",
+          "body": "People still use clueless Basis? I'm shocked!",
+          "score": 1,
+          "created_utc": 1796070568.0
+        },
+        {
+          "author": "mcSwizz14",
+          "body": "Worked at Yahoo, had to “fire” clients I’d worked hard to gain trust with over years when they stopped servicing mid market brands and agencies … it happens. ",
+          "score": 1,
+          "created_utc": 1796095712.0
+        },
+        {
+          "author": "Tet-Love-Throwaway",
+          "body": "Yeah but did cut off their access to the platform or just stop servicing them from a client services end?  The former is weird and the latter is common ",
+          "score": 1,
+          "created_utc": 1796096880.0
+        }
+      ]
+    },
+    {
+      "id": "1y9lxdg",
+      "title": "AI Digital",
+      "author": "Usual_Emotion7475",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y9lxdg/ai_digital/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y9lxdg/ai_digital/",
+      "created_utc": 1796077641.0,
+      "content": "Can someone explain what their differentiation is",
+      "num_comments": 10,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "VFL2015",
+          "body": "Nothing. ",
+          "score": 12,
+          "created_utc": 1796078381.0
+        },
+        {
+          "author": "Sharp-Cress-7595",
+          "body": "Thank you all for validating my gut. I can’t get a straight forward answer out of them on anything of substance. Just a bunch of sellers who also don’t know much.",
+          "score": 7,
+          "created_utc": 1796083313.0
+        },
+        {
+          "author": "Usual_Emotion7475",
+          "body": "Companies like this make it harder for legit ones. Wish some of these companies could just go away ",
+          "score": 5,
+          "created_utc": 1796084736.0
+        },
+        {
+          "author": "OrdinaryInside8",
+          "body": "Adnetwork with a shiny name. ",
+          "score": 4,
+          "created_utc": 1796080422.0
+        },
+        {
+          "author": "Emotional_Waltz_6542",
+          "body": "just a DSP reseller ",
+          "score": 4,
+          "created_utc": 1796087472.0
+        },
+        {
+          "author": "Away_Lengthiness6348",
+          "body": "Nothing. And there’s plenty of public information out there about the company’s leadership and business practices.",
+          "score": 3,
+          "created_utc": 1796084159.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "All smoke and mirrors right now. Have yet to see a scalable option. Waiting for our saviour Google to release AI bots so I can cut more of my teams. ",
+          "score": 2,
+          "created_utc": 1796080031.0
+        },
+        {
+          "author": "Away_Lengthiness6348",
+          "body": "Trust your gut. ",
+          "score": 1,
+          "created_utc": 1796084403.0
+        },
+        {
+          "author": "Safe-North8814",
+          "body": "What’s so bad about their ceo and cro? ",
+          "score": 2,
+          "created_utc": 1796084882.0
+        },
+        {
+          "author": "broadstreetrambler",
+          "body": "Yeah spill",
+          "score": 2,
+          "created_utc": 1796088334.0
         }
       ]
     }

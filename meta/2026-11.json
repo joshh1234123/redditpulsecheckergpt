@@ -734,6 +734,36 @@
       "link_flair_text": null,
       "thread_id": "1y8hdwe",
       "thread_path": "1y8hdwe.json"
+    },
+    {
+      "id": "1y9c9dg",
+      "title": "DSP minimum spends make no sense for agencies with seasonal clients",
+      "author": "Flat-Cherry-3109",
+      "score": 9,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y9c9dg/dsp_minimum_spends_make_no_sense_for_agencies/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y9c9dg/dsp_minimum_spends_make_no_sense_for_agencies/",
+      "created_utc": 1796055596.0,
+      "content": "What happens when half your clients pause their campaigns for a month?\n\nSome DSPs expect consistent spending just to maintain access. Which is fine for large agencies, but pretty inconvenient when you're managing a mix of seasonal businesses and smaller accounts.\n\nDo agencies just eat the minimum spend during quiet months? Or are there platforms where you can pause everything and pick up again without having to renegotiate access?",
+      "num_comments": 15,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1y9c9dg",
+      "thread_path": "1y9c9dg.json"
+    },
+    {
+      "id": "1y9lxdg",
+      "title": "AI Digital",
+      "author": "Usual_Emotion7475",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1y9lxdg/ai_digital/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1y9lxdg/ai_digital/",
+      "created_utc": 1796077641.0,
+      "content": "Can someone explain what their differentiation is",
+      "num_comments": 10,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1y9lxdg",
+      "thread_path": "1y9lxdg.json"
     }
   ]
 }
