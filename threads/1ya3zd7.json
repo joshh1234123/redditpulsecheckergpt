@@ -1,0 +1,22 @@
+{
+  "id": "1ya3zd7",
+  "thread_id": "1ya3zd7",
+  "title": "DV360 optimization question",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1ya3zd7/dv360_optimization_question/",
+  "created_utc": 1796133544.0,
+  "num_comments": 2,
+  "comments": [
+    {
+      "author": "goodgoaj",
+      "body": "Try again",
+      "score": 1,
+      "created_utc": 1796146357.0
+    },
+    {
+      "author": "freedom9802",
+      "body": "You can pull a placement report and exclude the low VTR performing sites. That will build the VTR better. Also increase the CPM with that so that it can reach better inventory. Also check the length of your creative, should be too long. ",
+      "score": 1,
+      "created_utc": 1796160557.0
+    }
+  ]
+}
