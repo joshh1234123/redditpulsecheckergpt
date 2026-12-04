@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-03T02:50:13.159287+00:00",
-    "total_posts": 2173,
-    "total_comments": 10703
+    "scrape_date": "2026-12-04T03:47:11.508691+00:00",
+    "total_posts": 2175,
+    "total_comments": 10707
   },
   "discussions": [
     {
@@ -96008,6 +96008,59 @@
       "over_18": false,
       "link_flair_text": null,
       "comments": []
+    },
+    {
+      "id": "1ybjhid",
+      "title": "Former PubMatic Execs Launch A Startup To Connect Buying And Selling Agents",
+      "author": "babyfootstink",
+      "score": 2,
+      "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ybjhid/former_pubmatic_execs_launch_a_startup_to_connect/",
+      "created_utc": 1796268543.0,
+      "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1ybvcog",
+      "title": "Advertising in Christmas Season?",
+      "author": "PNGMF",
+      "score": 0,
+      "url": "https://i.redd.it/u7kx6rovsc5i1.png",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ybvcog/advertising_in_christmas_season/",
+      "created_utc": 1796307886.0,
+      "content": "Let me know if you're looking for advertising inventory within the **world's #2 ride-hailing app globally**.\n\nWith inDrive Ads, you can launch campaigns across **25 markets worldwide in just a few clicks**, using Image and Video formats and more.\n\nFeel free to reach out for a quick call with our team: [ads@indrive.com](mailto:ads@indrive.com)",
+      "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Jackescalator",
+          "body": "What's in drive?",
+          "score": 1,
+          "created_utc": 1796308309.0
+        },
+        {
+          "author": "Lumiafan",
+          "body": "How can inDrive possibly be larger than Lyft?",
+          "score": 1,
+          "created_utc": 1796314973.0
+        },
+        {
+          "author": "PNGMF",
+          "body": "Ride Hailing app - Uber competitor",
+          "score": 1,
+          "created_utc": 1796309390.0
+        },
+        {
+          "author": "cuteman",
+          "body": "Unfortunately since reddit is global this guy is talking about random countries. Nevermind it's probably fluff",
+          "score": 1,
+          "created_utc": 1796332362.0
+        }
+      ]
     }
   ]
 }

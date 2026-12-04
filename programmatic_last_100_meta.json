@@ -6,32 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1wzb7zr",
-      "title": "57% of open CTV programmatic spend went to large screens, So What are we actually calling CTV?",
-      "author": "DataBeat_adtech",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1wzb7zr/57_of_open_ctv_programmatic_spend_went_to_large/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1wzb7zr/57_of_open_ctv_programmatic_spend_went_to_large/",
-      "created_utc": 1791313585.0,
-      "content": "Came across a piece on Pixalate’s latest CTV programmatic data and the 57% figure stood out.  \n57% of US open CTV programmatic spend went to large-screen devices like smart TVs. The remaining 43% went to mobile, tablets, and other smaller screens. What’s interesting is that all of this is still being grouped under CTV programmatic. If the device mix is this different, Are buyers getting enough transparency into what they’re actually buying and measuring? or Does the broader CTV label still make sense?  \nOpen RTB also represents only around 18-19% of total CTV spend. So there’s another question around how much of the market buyers can actually see through programmatic?  \nThere’s a measurement issue here too. An ad being served doesn’t necessarily mean it was viewed and a viewed ad doesn’t necessarily mean it got attention.  \nHow are agencies/DSPs and Pubs handling the CTV vs. OTT distinction in actual buys?",
-      "num_comments": 3,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
-      "id": "1wzgymq",
-      "title": "Pro search & social buyer... newbie programtic/ctv buyer - need help",
-      "author": "Ok_Formal3117",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1wzgymq/pro_search_social_buyer_newbie_programticctv/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1wzgymq/pro_search_social_buyer_newbie_programticctv/",
-      "created_utc": 1791327662.0,
-      "content": "Howdy - quite versed in social and search buying, with 10 years of experience, currently managing a little over $1 million a month on social alone. \n\nI own and run a business in the telehealth space, and a close competitor has posted articles on how successful they've been on CTV, which has certainly piqued my interest, given how successful we've been thus far on social. We don't have massive budgets yet for other platforms outside of social (maybe $50K a month to start). I've heard mixed reviews about self-serve platforms like Vibe and MNTN. \n\nGiven we're not dropping millions a month and ultimately need both strong attribution and decent ROAS / direct response, (not just brand awareness) are there any platforms or avenues you guys would suggest? Appreciate all the help and guidance. ",
-      "num_comments": 0,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1wzwa36",
       "title": "Spent my summer building the opposite of content marketing for our industry: Dayparter.com",
       "author": "SouthwestBLT",
@@ -1302,6 +1276,32 @@
       "created_utc": 1796164742.0,
       "content": "I come at programmatic from the ML side, and I wanted a way to test bidding and pricing models without burning live spend. I put together an open-source book and companion repo (**AdtechBook**: https://github.com/bgweber/AdtechBook) with a simulated mobile ad market, a Go DSP bidder, and Python training pipelines.\n\n* **Auction & market dynamics:** First-price auctions, winner's curse, bid shading, pacing, and MMP attribution delays/postbacks.\n* **Go DSP bidder (**`code/dsp`**):** OpenRTB handling, pricing equations (CPC/CPI/ROAS/CPA), holdouts, and native Go serving for LightGBM and DCNv2 models with a live console.\n* **ML & evaluation (**`code/training`**):** Training from bidder logs, out-of-time validation, and checking models against the simulator's ground-truth win and lift rates.",
       "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ybjhid",
+      "title": "Former PubMatic Execs Launch A Startup To Connect Buying And Selling Agents",
+      "author": "babyfootstink",
+      "score": 2,
+      "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ybjhid/former_pubmatic_execs_launch_a_startup_to_connect/",
+      "created_utc": 1796268543.0,
+      "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ybvcog",
+      "title": "Advertising in Christmas Season?",
+      "author": "PNGMF",
+      "score": 0,
+      "url": "https://i.redd.it/u7kx6rovsc5i1.png",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ybvcog/advertising_in_christmas_season/",
+      "created_utc": 1796307886.0,
+      "content": "Let me know if you're looking for advertising inventory within the **world's #2 ride-hailing app globally**.\n\nWith inDrive Ads, you can launch campaigns across **25 markets worldwide in just a few clicks**, using Image and Video formats and more.\n\nFeel free to reach out for a quick call with our team: [ads@indrive.com](mailto:ads@indrive.com)",
+      "num_comments": 4,
       "over_18": false,
       "link_flair_text": null
     }
