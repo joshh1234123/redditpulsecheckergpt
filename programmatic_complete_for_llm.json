@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-05T03:15:01.972172+00:00",
-    "total_posts": 2175,
+    "scrape_date": "2026-12-05T12:22:36.449813+00:00",
+    "total_posts": 2176,
     "total_comments": 10707
   },
   "discussions": [
@@ -96061,6 +96061,20 @@
           "created_utc": 1796332362.0
         }
       ]
+    },
+    {
+      "id": "1yde0ac",
+      "title": "For agency leads & Ad Ops managers: What technical ops work is actually still worth outsourcing in 2027+, and where do white-label teams fail?",
+      "author": "Accomplished-Half533",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yde0ac/for_agency_leads_ad_ops_managers_what_technical/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yde0ac/for_agency_leads_ad_ops_managers_what_technical/",
+      "created_utc": 1796463799.0,
+      "content": "Looking for a candid reality check from people running Ad Ops or agency teams in the US/UK/EU/AU markets.  \nBackground: I have \\~5 years of hands-on Ad Ops experience in India across both publisher side (FreeWheel) and advertiser side (CM360 trafficking, Floodlight setup, QA) at large agencies. I'm thinking long-term (next 5–10 years) about upskilling beyond pure trafficking and eventually building a small, specialized white-label technical ops desk for boutique agencies.  \nI already assume basic manual trafficking and standard reporting are getting squeezed hard by automation, AI workflows, and margin pressure. So before I spend the next year investing heavily in the wrong stack, I'd love honest feedback from folks on the buying/managing side:  \n1. If you use (or have considered using) an outsourced/white-label technical ops partner, what specific headaches are you actually willing to pay for right now? (e.g., server-side GTM / CAPI / Consent Mode v2, Floodlight & attribution QA, offline CRM conversion loops, data pipelines/Looker, or something else entirely?)  \n2. What makes you immediately fire or regret hiring an offshore white-label Ad Ops partner?  \n3. If you were starting a lean B2B technical ops service from scratch today with a 10-year horizon, what niche would you bet on—and what would you avoid completely?  \nNot pitching anything or dropping links—just trying to get real ground-truth from people dealing with these bottlenecks daily. Appreciate any brutally honest takes.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }

@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1wzwa36",
-      "title": "Spent my summer building the opposite of content marketing for our industry: Dayparter.com",
-      "author": "SouthwestBLT",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1wzwa36/spent_my_summer_building_the_opposite_of_content/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1wzwa36/spent_my_summer_building_the_opposite_of_content/",
-      "created_utc": 1791379024.0,
-      "content": "Most resources in our industry are content marketing for someone's SaaS product or agency. For the last few months I've been building the opposite: [dayparter.com](http://dayparter.com). It's still new, but I think it can genuinely make your job easier, and I'm adding to it every week.\n\n* **Vendor directory:** figure out who's who in the zoo, get in touch with them, and grab their logo for your deck without wading through made-for-advertising nonsense. Every logo is verified by hand.\n* **Calculators:** CPM, CPCV, VTR and more, built for planning rather than one quick sum. Probably more features than a CPM calculator needs.\n* **Templates:** media plans, briefs, pacing tools. Stick your logo on and have at it.\n* **Articles:** mostly junior-focused for now: 101s, what agencies do, what programmatic actually is.\n\nTotally free, no signup, no email capture, not tied to any agency or ad tech company. AI helped with the code; the design, writing is mine ([AI statement](https://dayparter.com/ai-statement)). It'll hopefully carry a light amount of programmatic display down the track but at the moment its just something i am doing to be helpful.\n\nI really hope you give it a look, would love any feedback or missing features you'd like to see.",
-      "num_comments": 3,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x0759e",
       "title": "Dooh for eoy?",
       "author": "Specialist_Plenty440",
@@ -1302,6 +1289,19 @@
       "created_utc": 1796307886.0,
       "content": "Let me know if you're looking for advertising inventory within the **world's #2 ride-hailing app globally**.\n\nWith inDrive Ads, you can launch campaigns across **25 markets worldwide in just a few clicks**, using Image and Video formats and more.\n\nFeel free to reach out for a quick call with our team: [ads@indrive.com](mailto:ads@indrive.com)",
       "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yde0ac",
+      "title": "For agency leads & Ad Ops managers: What technical ops work is actually still worth outsourcing in 2027+, and where do white-label teams fail?",
+      "author": "Accomplished-Half533",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yde0ac/for_agency_leads_ad_ops_managers_what_technical/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yde0ac/for_agency_leads_ad_ops_managers_what_technical/",
+      "created_utc": 1796463799.0,
+      "content": "Looking for a candid reality check from people running Ad Ops or agency teams in the US/UK/EU/AU markets.  \nBackground: I have \\~5 years of hands-on Ad Ops experience in India across both publisher side (FreeWheel) and advertiser side (CM360 trafficking, Floodlight setup, QA) at large agencies. I'm thinking long-term (next 5–10 years) about upskilling beyond pure trafficking and eventually building a small, specialized white-label technical ops desk for boutique agencies.  \nI already assume basic manual trafficking and standard reporting are getting squeezed hard by automation, AI workflows, and margin pressure. So before I spend the next year investing heavily in the wrong stack, I'd love honest feedback from folks on the buying/managing side:  \n1. If you use (or have considered using) an outsourced/white-label technical ops partner, what specific headaches are you actually willing to pay for right now? (e.g., server-side GTM / CAPI / Consent Mode v2, Floodlight & attribution QA, offline CRM conversion loops, data pipelines/Looker, or something else entirely?)  \n2. What makes you immediately fire or regret hiring an offshore white-label Ad Ops partner?  \n3. If you were starting a lean B2B technical ops service from scratch today with a 10-year horizon, what niche would you bet on—and what would you avoid completely?  \nNot pitching anything or dropping links—just trying to get real ground-truth from people dealing with these bottlenecks daily. Appreciate any brutally honest takes.",
+      "num_comments": 0,
       "over_18": false,
       "link_flair_text": null
     }
