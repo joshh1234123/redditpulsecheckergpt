@@ -149,6 +149,21 @@
       "link_flair_text": null,
       "thread_id": "1yew81g",
       "thread_path": "1yew81g.json"
+    },
+    {
+      "id": "1yfbulm",
+      "title": "OpenSincera 1.1: New APIs + Data",
+      "author": "sulleh",
+      "score": 10,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yfbulm/opensincera_11_new_apis_data/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yfbulm/opensincera_11_new_apis_data/",
+      "created_utc": 1796670877.0,
+      "content": "Hi r/programmatic! We wanted to let you know that we've shipped OpenSincera 1.1 - many of the existing APIs now return more detail, including the mobile vs. desktop breakouts this sub asked for. We've also added new datasets, especially App Store and bundle APIs.\n\nA lot of what we build comes feedback from this subreddit. The most common use case is dynamic targeting lists, which used to be web-only. Now there's A2CR for CTV and bundle mappings, so you can automate targeting and reporting. For example, your workflow can tell that \"b08bg9mpt9\" from reporting logs is actually Peacock on Amazon FireTV. Getting started is easy: drop your API key into Claude and start exploring.\n\nSorry for the seemingly shameless self-promotion. Many of the features are ones you asked for, and qw wanted to let you know they're live! Full API and feature details are outlined in this blog post: [https://cera.team/posts/announcing-opensincera-1-1/](https://cera.team/posts/announcing-opensincera-1-1/)\n\nWe're also putting together a showcase of apps and workflows built on OpenSincera data. If you've built something and want to be included, DM me. Access to OpenSincera is and will remain free for anyone in the industry, so please keep the feedback coming.",
+      "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1yfbulm",
+      "thread_path": "1yfbulm.json"
     }
   ]
 }
