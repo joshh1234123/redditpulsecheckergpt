@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x11o98",
-      "title": "Why was Jeff Green not at Advertising Week?",
-      "author": "Madhops90s",
-      "score": 3,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x11o98/why_was_jeff_green_not_at_advertising_week/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x11o98/why_was_jeff_green_not_at_advertising_week/",
-      "created_utc": 1791490907.0,
-      "content": "I keep hearing speculation but does anyone have actual intel on what's happening with TTD leadership?",
-      "num_comments": 3,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x11xyo",
       "title": "Apple's blatant abuse of its dominant position (and a note about IAB Techlab's reaction)",
       "author": "passani",
@@ -1302,6 +1289,19 @@
       "created_utc": 1796670877.0,
       "content": "Hi r/programmatic! We wanted to let you know that we've shipped OpenSincera 1.1 - many of the existing APIs now return more detail, including the mobile vs. desktop breakouts this sub asked for. We've also added new datasets, especially App Store and bundle APIs.\n\nA lot of what we build comes feedback from this subreddit. The most common use case is dynamic targeting lists, which used to be web-only. Now there's A2CR for CTV and bundle mappings, so you can automate targeting and reporting. For example, your workflow can tell that \"b08bg9mpt9\" from reporting logs is actually Peacock on Amazon FireTV. Getting started is easy: drop your API key into Claude and start exploring.\n\nSorry for the seemingly shameless self-promotion. Many of the features are ones you asked for, and qw wanted to let you know they're live! Full API and feature details are outlined in this blog post: [https://cera.team/posts/announcing-opensincera-1-1/](https://cera.team/posts/announcing-opensincera-1-1/)\n\nWe're also putting together a showcase of apps and workflows built on OpenSincera data. If you've built something and want to be included, DM me. Access to OpenSincera is and will remain free for anyone in the industry, so please keep the feedback coming.",
       "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yfzwrz",
+      "title": "A buyer won 442M ad auctions for just $109K. Some of those ads were used to deliver spyware. Would this have raised any red flags on your end?",
+      "author": "PuzzledBag931",
+      "score": 11,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yfzwrz/a_buyer_won_442m_ad_auctions_for_just_109k_some/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yfzwrz/a_buyer_won_442m_ad_auctions_for_just_109k_some/",
+      "created_utc": 1796743446.0,
+      "content": "Been reading the Citizen Lab and Confiant research from Oct 15 about Discover-Tech, an Israeli company buying ads through its own DSP, MyDSP.\n\nCitizen Lab linked attacks involving at least 45 Al Jazeera devices in 2024 and 2025, with high confidence, to Candiru spyware delivered through advertising.\n\nBut what caught my attention was the buying pattern.\n\nBased on the researchers' interpretation of the company's exposed records, between March and June 2026:\n\n• 3.77 billion bids  \n• 442 million wins  \n• Roughly $109K in spend\n\nThat's an implied CPM of around $0.25.\n\nReuters reported that many of the ads were for fairly ordinary products like phones and earbuds, appearing across 120K+ websites and 75K+ apps.\n\nAround one in five bids involved ads containing a tracking script. The malicious activity was selectively targeted, making it difficult to detect through conventional creative scanning.\n\nWhat's also interesting is that the company had been on IAB Europe's GVL and Google's certified vendor list for about six years. Beeswax and Eskimi cut ties after the research came out.\n\nCurious what people working in programmatic think. Would that kind of buying pattern actually raise any red flags on your side? Hundreds of millions of wins, relatively little spend, and no obvious advertisers behind the campaigns.\n\nOr would it just look like another low CPM buyer and get lost in the noise?\n\nFull disclosure: I made a documentary about this that goes through the advertising supply chain, if anyone's interested in more details: [https://youtu.be/tY4gza03UEU](https://youtu.be/tY4gza03UEU)",
+      "num_comments": 11,
       "over_18": false,
       "link_flair_text": null
     }

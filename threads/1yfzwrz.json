@@ -1,0 +1,76 @@
+{
+  "id": "1yfzwrz",
+  "thread_id": "1yfzwrz",
+  "title": "A buyer won 442M ad auctions for just $109K. Some of those ads were used to deliver spyware. Would this have raised any red flags on your end?",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1yfzwrz/a_buyer_won_442m_ad_auctions_for_just_109k_some/",
+  "created_utc": 1796743446.0,
+  "num_comments": 11,
+  "comments": [
+    {
+      "author": "svmonkey",
+      "body": "There are a lot of low CPM buyers out there.  A $0.25 CPM is not inherently suspicious.",
+      "score": 9,
+      "created_utc": 1796744285.0
+    },
+    {
+      "author": "MicroSofty88",
+      "body": "Geo is very relevant to CPM. If they were buying ads in the Middle East the CPM won’t be the same as the US market. Keep in the mind the costs you’re listing are likely in USD, not local currency ",
+      "score": 5,
+      "created_utc": 1796749397.0
+    },
+    {
+      "author": "bradatlarge",
+      "body": "super interesting and I'm going to watch that YT video. Thank you.",
+      "score": 2,
+      "created_utc": 1796744503.0
+    },
+    {
+      "author": "captainjck",
+      "body": "Thanks dor sharing, will watch",
+      "score": 2,
+      "created_utc": 1796748674.0
+    },
+    {
+      "author": "ferrerosaur",
+      "body": "Will check it out",
+      "score": 2,
+      "created_utc": 1796749073.0
+    },
+    {
+      "author": "PuzzledBag931",
+      "body": "Ok fair, the cpm thing was my own maths, the researchers were more worried about the targeting (ad IDs, IPs, which orgs' devices got hit) than the price. what would make you look twice at a buyer like that, if not price? ",
+      "score": 4,
+      "created_utc": 1796749505.0
+    },
+    {
+      "author": "Kyshawn_Patos",
+      "body": "depends on the geo and inventory, but pulling 442M wins on generic phone and earbud ads with no clear brand attached usually looks at least a little sketchy",
+      "score": 2,
+      "created_utc": 1796749448.0
+    },
+    {
+      "author": "PuzzledBag931",
+      "body": "good point, going by IP the bids were spread across 161 countries so it's a blended number, not one market. and yeah it's USD, the researchers read the cost field as micros of USD",
+      "score": 1,
+      "created_utc": 1796750248.0
+    },
+    {
+      "author": "PuzzledBag931",
+      "body": "cheers, let me know what you think once you've watched it",
+      "score": 1,
+      "created_utc": 1796748191.0
+    },
+    {
+      "author": "PuzzledBag931",
+      "body": "thanks! the five-step breakdown around 4 min is the main bit if you're short on time",
+      "score": 1,
+      "created_utc": 1796749756.0
+    },
+    {
+      "author": "Ram_Sh99",
+      "body": "If its through Native ads its a very normal pattern..funnily enough the dominating in in Native ads are Israelis as well (Taboola and Outbrain)",
+      "score": 1,
+      "created_utc": 1796761053.0
+    }
+  ]
+}

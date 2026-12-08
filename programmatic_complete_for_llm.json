@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-08T08:24:16.156440+00:00",
-    "total_posts": 2178,
-    "total_comments": 10713
+    "scrape_date": "2026-12-08T20:41:20.193456+00:00",
+    "total_posts": 2179,
+    "total_comments": 10724
   },
   "discussions": [
     {
@@ -96139,6 +96139,87 @@
           "body": "nice when feedback doesnt just go into a void for once",
           "score": 1,
           "created_utc": 1796677326.0
+        }
+      ]
+    },
+    {
+      "id": "1yfzwrz",
+      "title": "A buyer won 442M ad auctions for just $109K. Some of those ads were used to deliver spyware. Would this have raised any red flags on your end?",
+      "author": "PuzzledBag931",
+      "score": 11,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yfzwrz/a_buyer_won_442m_ad_auctions_for_just_109k_some/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yfzwrz/a_buyer_won_442m_ad_auctions_for_just_109k_some/",
+      "created_utc": 1796743446.0,
+      "content": "Been reading the Citizen Lab and Confiant research from Oct 15 about Discover-Tech, an Israeli company buying ads through its own DSP, MyDSP.\n\nCitizen Lab linked attacks involving at least 45 Al Jazeera devices in 2024 and 2025, with high confidence, to Candiru spyware delivered through advertising.\n\nBut what caught my attention was the buying pattern.\n\nBased on the researchers' interpretation of the company's exposed records, between March and June 2026:\n\n• 3.77 billion bids  \n• 442 million wins  \n• Roughly $109K in spend\n\nThat's an implied CPM of around $0.25.\n\nReuters reported that many of the ads were for fairly ordinary products like phones and earbuds, appearing across 120K+ websites and 75K+ apps.\n\nAround one in five bids involved ads containing a tracking script. The malicious activity was selectively targeted, making it difficult to detect through conventional creative scanning.\n\nWhat's also interesting is that the company had been on IAB Europe's GVL and Google's certified vendor list for about six years. Beeswax and Eskimi cut ties after the research came out.\n\nCurious what people working in programmatic think. Would that kind of buying pattern actually raise any red flags on your side? Hundreds of millions of wins, relatively little spend, and no obvious advertisers behind the campaigns.\n\nOr would it just look like another low CPM buyer and get lost in the noise?\n\nFull disclosure: I made a documentary about this that goes through the advertising supply chain, if anyone's interested in more details: [https://youtu.be/tY4gza03UEU](https://youtu.be/tY4gza03UEU)",
+      "num_comments": 11,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "svmonkey",
+          "body": "There are a lot of low CPM buyers out there.  A $0.25 CPM is not inherently suspicious.",
+          "score": 9,
+          "created_utc": 1796744285.0
+        },
+        {
+          "author": "MicroSofty88",
+          "body": "Geo is very relevant to CPM. If they were buying ads in the Middle East the CPM won’t be the same as the US market. Keep in the mind the costs you’re listing are likely in USD, not local currency ",
+          "score": 5,
+          "created_utc": 1796749397.0
+        },
+        {
+          "author": "bradatlarge",
+          "body": "super interesting and I'm going to watch that YT video. Thank you.",
+          "score": 2,
+          "created_utc": 1796744503.0
+        },
+        {
+          "author": "captainjck",
+          "body": "Thanks dor sharing, will watch",
+          "score": 2,
+          "created_utc": 1796748674.0
+        },
+        {
+          "author": "ferrerosaur",
+          "body": "Will check it out",
+          "score": 2,
+          "created_utc": 1796749073.0
+        },
+        {
+          "author": "PuzzledBag931",
+          "body": "Ok fair, the cpm thing was my own maths, the researchers were more worried about the targeting (ad IDs, IPs, which orgs' devices got hit) than the price. what would make you look twice at a buyer like that, if not price? ",
+          "score": 4,
+          "created_utc": 1796749505.0
+        },
+        {
+          "author": "Kyshawn_Patos",
+          "body": "depends on the geo and inventory, but pulling 442M wins on generic phone and earbud ads with no clear brand attached usually looks at least a little sketchy",
+          "score": 2,
+          "created_utc": 1796749448.0
+        },
+        {
+          "author": "PuzzledBag931",
+          "body": "good point, going by IP the bids were spread across 161 countries so it's a blended number, not one market. and yeah it's USD, the researchers read the cost field as micros of USD",
+          "score": 1,
+          "created_utc": 1796750248.0
+        },
+        {
+          "author": "PuzzledBag931",
+          "body": "cheers, let me know what you think once you've watched it",
+          "score": 1,
+          "created_utc": 1796748191.0
+        },
+        {
+          "author": "PuzzledBag931",
+          "body": "thanks! the five-step breakdown around 4 min is the main bit if you're short on time",
+          "score": 1,
+          "created_utc": 1796749756.0
+        },
+        {
+          "author": "Ram_Sh99",
+          "body": "If its through Native ads its a very normal pattern..funnily enough the dominating in in Native ads are Israelis as well (Taboola and Outbrain)",
+          "score": 1,
+          "created_utc": 1796761053.0
         }
       ]
     }
