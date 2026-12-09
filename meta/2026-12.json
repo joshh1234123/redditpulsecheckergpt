@@ -179,6 +179,21 @@
       "link_flair_text": null,
       "thread_id": "1yfzwrz",
       "thread_path": "1yfzwrz.json"
+    },
+    {
+      "id": "1ygreu6",
+      "title": "Bid rate for native web inventory",
+      "author": "Independent_Range530",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "created_utc": 1796826731.0,
+      "content": "Hi everyone, \n\nI'm consulting for a publisher who wants to implement native ads on their website and I'm trying to find out realistically what bid rate we could expect from traditional SSPs like Triplelift, Magnite, OpenX etc.. via Prebid. \n\nWould anyone have a rough idea or market examples from websites? Bonus point if it's in the french market, since it's a french website. \n\nThanks a lot ! ",
+      "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1ygreu6",
+      "thread_path": "1ygreu6.json"
     }
   ]
 }

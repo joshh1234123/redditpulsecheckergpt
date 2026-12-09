@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-09T05:15:23.048003+00:00",
-    "total_posts": 2179,
-    "total_comments": 10724
+    "scrape_date": "2026-12-09T19:13:22.078424+00:00",
+    "total_posts": 2180,
+    "total_comments": 10727
   },
   "discussions": [
     {
@@ -96220,6 +96220,39 @@
           "body": "If its through Native ads its a very normal pattern..funnily enough the dominating in in Native ads are Israelis as well (Taboola and Outbrain)",
           "score": 1,
           "created_utc": 1796761053.0
+        }
+      ]
+    },
+    {
+      "id": "1ygreu6",
+      "title": "Bid rate for native web inventory",
+      "author": "Independent_Range530",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "created_utc": 1796826731.0,
+      "content": "Hi everyone, \n\nI'm consulting for a publisher who wants to implement native ads on their website and I'm trying to find out realistically what bid rate we could expect from traditional SSPs like Triplelift, Magnite, OpenX etc.. via Prebid. \n\nWould anyone have a rough idea or market examples from websites? Bonus point if it's in the french market, since it's a french website. \n\nThanks a lot ! ",
+      "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Dangerous-Cod-391",
+          "body": "Your question is equivalent to:\n\nHi everyone,\n\nI am planning on buying a car. How much does it cost?\n\nBid rate is not an inherent property of an SSP or an ad format. It is the outcome of a specific combination of inventory, demand, auction configuration and traffic.\n\nEach of those 4 further develops into more questions - GEOs, viewability, vertical, bounce rate, average duration and many many more. To get an estimate you need to share:\n\nTraffic volume and GEO distribution.\n\nDesktop vs. mobile traffic.\n\nThe type and placement of the native inventory (in-feed, in-article, recommendation widget, etc.).\n\nThe SSP's access to relevant advertiser demand in that particular market.\n\nFloor prices, auction timeout and consent/identity signals.\n\nThe native assets and specifications you're passing through Prebid.\n\nAlso are you looking for bid response rate, win rate, fill rate, CPM, eCPM, RPM or ? \n\nUltimately, the best way to find out is to run a controlled test and see actual performance.",
+          "score": 3,
+          "created_utc": 1796827498.0
+        },
+        {
+          "author": "Independent_Range530",
+          "body": "Thanks for your answer. I agree it's a long stretch but finding a range is possible no ? Maybe someone knows if it's in the 20% range or the 80% ? \n\nAbout your points :   \n\\- It's in France  \n\\- Millions of monthly requests   \n\\- No floor prices, standard consent rate on cookies, no PII",
+          "score": 1,
+          "created_utc": 1796827969.0
+        },
+        {
+          "author": "Dangerous-Cod-391",
+          "body": "That helps narrow things down considerably.  \nGiven the french traffic, millions of monthly requests, no floors and a standard consent setup, I'd say it's reasonable to expect meaningful demand. If I had to put a directional estimate on it, I'd initially investigate something in the 10–30% bid response range per SSP, rather than assume higher, tho it is quite likely.  \n  \nWith multiple SSPs competing, the combined percentage of requests receiving at least one valid bid could be considerably higher, probably closer to 100% if you also have fallback.  \nHowever, I'd still want to know two things:\n\n  \nWhat's the actual consent rate (percentage of requests with valid advertising consent)?  \nWhat's the publisher's vertical and traffic split between desktop and mobile?  \n  \nThose can make a substantial difference.",
+          "score": 1,
+          "created_utc": 1796828290.0
         }
       ]
     }

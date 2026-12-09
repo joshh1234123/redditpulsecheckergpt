@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x11xyo",
-      "title": "Apple's blatant abuse of its dominant position (and a note about IAB Techlab's reaction)",
-      "author": "passani",
-      "score": 1,
-      "url": "https://medium.com/@luca.passani/oxygen-tanks-and-clean-air-lets-not-take-apple-s-power-as-a-given-0cfe7dfe3de2",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x11xyo/apples_blatant_abuse_of_its_dominant_position_and/",
-      "created_utc": 1791491526.0,
-      "content": "",
-      "num_comments": 0,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x1qp89",
       "title": "CPM of YouTube CTV inventory in Canada",
       "author": "DonSalaam",
@@ -1302,6 +1289,19 @@
       "created_utc": 1796743446.0,
       "content": "Been reading the Citizen Lab and Confiant research from Oct 15 about Discover-Tech, an Israeli company buying ads through its own DSP, MyDSP.\n\nCitizen Lab linked attacks involving at least 45 Al Jazeera devices in 2024 and 2025, with high confidence, to Candiru spyware delivered through advertising.\n\nBut what caught my attention was the buying pattern.\n\nBased on the researchers' interpretation of the company's exposed records, between March and June 2026:\n\n• 3.77 billion bids  \n• 442 million wins  \n• Roughly $109K in spend\n\nThat's an implied CPM of around $0.25.\n\nReuters reported that many of the ads were for fairly ordinary products like phones and earbuds, appearing across 120K+ websites and 75K+ apps.\n\nAround one in five bids involved ads containing a tracking script. The malicious activity was selectively targeted, making it difficult to detect through conventional creative scanning.\n\nWhat's also interesting is that the company had been on IAB Europe's GVL and Google's certified vendor list for about six years. Beeswax and Eskimi cut ties after the research came out.\n\nCurious what people working in programmatic think. Would that kind of buying pattern actually raise any red flags on your side? Hundreds of millions of wins, relatively little spend, and no obvious advertisers behind the campaigns.\n\nOr would it just look like another low CPM buyer and get lost in the noise?\n\nFull disclosure: I made a documentary about this that goes through the advertising supply chain, if anyone's interested in more details: [https://youtu.be/tY4gza03UEU](https://youtu.be/tY4gza03UEU)",
       "num_comments": 11,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ygreu6",
+      "title": "Bid rate for native web inventory",
+      "author": "Independent_Range530",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ygreu6/bid_rate_for_native_web_inventory/",
+      "created_utc": 1796826731.0,
+      "content": "Hi everyone, \n\nI'm consulting for a publisher who wants to implement native ads on their website and I'm trying to find out realistically what bid rate we could expect from traditional SSPs like Triplelift, Magnite, OpenX etc.. via Prebid. \n\nWould anyone have a rough idea or market examples from websites? Bonus point if it's in the french market, since it's a french website. \n\nThanks a lot ! ",
+      "num_comments": 3,
       "over_18": false,
       "link_flair_text": null
     }
