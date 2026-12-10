@@ -194,6 +194,21 @@
       "link_flair_text": null,
       "thread_id": "1ygreu6",
       "thread_path": "1ygreu6.json"
+    },
+    {
+      "id": "1yh9jxz",
+      "title": "Data targeting : Supply vs Buyside",
+      "author": "ProblemNo161",
+      "score": 3,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "created_utc": 1796875662.0,
+      "content": "Is pushing audience targeting to the supply side actually helping or am I just moving the financials from one platform to another.\n\nLogically it removes the CPM based fees from the DSP and essentially increases an advertisers % of working media. But wouldn’t that cost be absorbed in the floor price of a PMP - thereby raising CPM’s just reflected differently.\n\nIf anyone has a visual or layout of how this works- would be appreciated to help understand where and how the fees may be applied and what is a successful scenario or metrics to evaluate  to test the impact and differences?",
+      "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1yh9jxz",
+      "thread_path": "1yh9jxz.json"
     }
   ]
 }

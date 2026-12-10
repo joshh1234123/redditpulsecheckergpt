@@ -1,0 +1,34 @@
+{
+  "id": "1yh9jxz",
+  "thread_id": "1yh9jxz",
+  "title": "Data targeting : Supply vs Buyside",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+  "created_utc": 1796875662.0,
+  "num_comments": 4,
+  "comments": [
+    {
+      "author": "Careless-Courage-385",
+      "body": "It all depends on the DSP and how transparent they are about fees and such. If you add the targeting to the SSP, the audience targeting fees are built in within the CPM, with no control, and each time any changes need to be made, they have to be made on SSP side. And also not being able to see what is affecting the bids or scale. With having the control and being able to really see what is going on behind the scenes makes a lot of difference. One way or another, you are paying for it. ",
+      "score": 3,
+      "created_utc": 1796876050.0
+    },
+    {
+      "author": "ladipn",
+      "body": "Run both?   \nThen judge on CPM and performance ",
+      "score": 2,
+      "created_utc": 1796875919.0
+    },
+    {
+      "author": "Any-Belt5994",
+      "body": "If you’re using data, you’re paying for it somewhere. Nobody is giving it away for free. I would prefer it on DSP side, because I believe the buyer is more incentivized for good performance than the seller. ",
+      "score": 1,
+      "created_utc": 1796877117.0
+    },
+    {
+      "author": "FreterTiiote79",
+      "body": "if a deal stops scaling with the audience baked into the SSP, how do you tell whether its the segment size or the publisher floor choking the bid stream?",
+      "score": 1,
+      "created_utc": 1796880815.0
+    }
+  ]
+}

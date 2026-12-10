@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x1qp89",
-      "title": "CPM of YouTube CTV inventory in Canada",
-      "author": "DonSalaam",
-      "score": 2,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x1qp89/cpm_of_youtube_ctv_inventory_in_canada/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x1qp89/cpm_of_youtube_ctv_inventory_in_canada/",
-      "created_utc": 1791565149.0,
-      "content": "For those who are running YouTube CTV campaigns on DV360, what is the CPM you are seeing when targeting Canadian audiences?",
-      "num_comments": 1,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x1snju",
       "title": "Beeswax display not starting",
       "author": "Sea_Character7997",
@@ -1302,6 +1289,19 @@
       "created_utc": 1796826731.0,
       "content": "Hi everyone, \n\nI'm consulting for a publisher who wants to implement native ads on their website and I'm trying to find out realistically what bid rate we could expect from traditional SSPs like Triplelift, Magnite, OpenX etc.. via Prebid. \n\nWould anyone have a rough idea or market examples from websites? Bonus point if it's in the french market, since it's a french website. \n\nThanks a lot ! ",
       "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yh9jxz",
+      "title": "Data targeting : Supply vs Buyside",
+      "author": "ProblemNo161",
+      "score": 3,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "created_utc": 1796875662.0,
+      "content": "Is pushing audience targeting to the supply side actually helping or am I just moving the financials from one platform to another.\n\nLogically it removes the CPM based fees from the DSP and essentially increases an advertisers % of working media. But wouldn’t that cost be absorbed in the floor price of a PMP - thereby raising CPM’s just reflected differently.\n\nIf anyone has a visual or layout of how this works- would be appreciated to help understand where and how the fees may be applied and what is a successful scenario or metrics to evaluate  to test the impact and differences?",
+      "num_comments": 4,
       "over_18": false,
       "link_flair_text": null
     }

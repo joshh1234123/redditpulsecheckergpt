@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-09T19:13:22.078424+00:00",
-    "total_posts": 2180,
-    "total_comments": 10727
+    "scrape_date": "2026-12-10T08:27:38.698149+00:00",
+    "total_posts": 2181,
+    "total_comments": 10731
   },
   "discussions": [
     {
@@ -96253,6 +96253,45 @@
           "body": "That helps narrow things down considerably.  \nGiven the french traffic, millions of monthly requests, no floors and a standard consent setup, I'd say it's reasonable to expect meaningful demand. If I had to put a directional estimate on it, I'd initially investigate something in the 10–30% bid response range per SSP, rather than assume higher, tho it is quite likely.  \n  \nWith multiple SSPs competing, the combined percentage of requests receiving at least one valid bid could be considerably higher, probably closer to 100% if you also have fallback.  \nHowever, I'd still want to know two things:\n\n  \nWhat's the actual consent rate (percentage of requests with valid advertising consent)?  \nWhat's the publisher's vertical and traffic split between desktop and mobile?  \n  \nThose can make a substantial difference.",
           "score": 1,
           "created_utc": 1796828290.0
+        }
+      ]
+    },
+    {
+      "id": "1yh9jxz",
+      "title": "Data targeting : Supply vs Buyside",
+      "author": "ProblemNo161",
+      "score": 3,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yh9jxz/data_targeting_supply_vs_buyside/",
+      "created_utc": 1796875662.0,
+      "content": "Is pushing audience targeting to the supply side actually helping or am I just moving the financials from one platform to another.\n\nLogically it removes the CPM based fees from the DSP and essentially increases an advertisers % of working media. But wouldn’t that cost be absorbed in the floor price of a PMP - thereby raising CPM’s just reflected differently.\n\nIf anyone has a visual or layout of how this works- would be appreciated to help understand where and how the fees may be applied and what is a successful scenario or metrics to evaluate  to test the impact and differences?",
+      "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Careless-Courage-385",
+          "body": "It all depends on the DSP and how transparent they are about fees and such. If you add the targeting to the SSP, the audience targeting fees are built in within the CPM, with no control, and each time any changes need to be made, they have to be made on SSP side. And also not being able to see what is affecting the bids or scale. With having the control and being able to really see what is going on behind the scenes makes a lot of difference. One way or another, you are paying for it. ",
+          "score": 3,
+          "created_utc": 1796876050.0
+        },
+        {
+          "author": "ladipn",
+          "body": "Run both?   \nThen judge on CPM and performance ",
+          "score": 2,
+          "created_utc": 1796875919.0
+        },
+        {
+          "author": "Any-Belt5994",
+          "body": "If you’re using data, you’re paying for it somewhere. Nobody is giving it away for free. I would prefer it on DSP side, because I believe the buyer is more incentivized for good performance than the seller. ",
+          "score": 1,
+          "created_utc": 1796877117.0
+        },
+        {
+          "author": "FreterTiiote79",
+          "body": "if a deal stops scaling with the audience baked into the SSP, how do you tell whether its the segment size or the publisher floor choking the bid stream?",
+          "score": 1,
+          "created_utc": 1796880815.0
         }
       ]
     }
