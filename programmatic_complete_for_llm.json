@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-10T08:27:38.698149+00:00",
-    "total_posts": 2181,
+    "scrape_date": "2026-12-11T01:48:21.773952+00:00",
+    "total_posts": 2182,
     "total_comments": 10731
   },
   "discussions": [
@@ -96294,6 +96294,20 @@
           "created_utc": 1796880815.0
         }
       ]
+    },
+    {
+      "id": "1yhnywk",
+      "title": "Sharing our Dec ads.txt data- resellers added 126.4k net lines against 18.5k for direct",
+      "author": "DataBeat_adtech",
+      "score": 3,
+      "url": "https://i.redd.it/gaq6q6trlr6i1.png",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yhnywk/sharing_our_dec_adstxt_data_resellers_added_1264k/",
+      "created_utc": 1796922776.0,
+      "content": "The ads.txt growth split is the part worth looking at this month, not the growth itself.\n\n277.5k ads.txt lines added, 132.6k removed resulting net 144.9k. Resellers were 126.4k of that & direct only 18.5k. For every reseller line removed more than 2 went in. Direct wasn't shrinking, it just got outpaced badly, which doesn't look like a market cleaning up its supply paths - looks more like Pubs widening reach through resellers while leaving the direct relationships they already had alone.\n\nOn the SSP side Contextweb led at 5,293 net lines with Adswizz at 3,926. neither is a big omnichannel exchange, one's contextual & the other does programmatic audio. So the lines went to partners bringing demand a generic connection probably wouldn't reach.\n\nDirect connections moved differently. Index exchange led established with 1,352 domain gains and Amagi led emerging at 578, which again skews toward specific capability rather than scale.\n\nThe duplication numbers are where it gets more interesting. Established and Scaling both sat at 28%, but established had reseller-only at 50.76% against 39.09% for emerging. Same headline rate, completely different dependence on reseller paths underneath it.\n\nCaveat, app inventory is in scope now and SSP line counts reset to a new baseline, so anything compared against earlier months needs care.\n\nThe question going into next year isn't whether publishers are adding or cutting supply, it's whether the extra reach is actually unique inventory or just more routes into the same domains.",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }
