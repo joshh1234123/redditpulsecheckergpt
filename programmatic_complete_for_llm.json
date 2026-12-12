@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-11T17:26:16.703715+00:00",
-    "total_posts": 2182,
-    "total_comments": 10731
+    "scrape_date": "2026-12-12T08:54:50.405241+00:00",
+    "total_posts": 2183,
+    "total_comments": 10742
   },
   "discussions": [
     {
@@ -96308,6 +96308,87 @@
       "over_18": false,
       "link_flair_text": null,
       "comments": []
+    },
+    {
+      "id": "1yirvwl",
+      "title": "Learned this new thing about StackAdapt and it’s awesome!",
+      "author": "True_to_my_name",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yirvwl/learned_this_new_thing_about_stackadapt_and_its/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yirvwl/learned_this_new_thing_about_stackadapt_and_its/",
+      "created_utc": 1797038618.0,
+      "content": "I’ve been a client of StackAdapt for a while. For the most part we operate in a very self-serve format. So my rep told me that StackAdapt is apparently divided into two teams for self serve clients - their core team which gives you access to an AE and an AM and their Client Support team. When we were with our AM (who was awesome tbh! - very strategic and sent some amazing reports), they told us they can’t make any changes or optimizations to our campaign because we were self serve. However, since moving to the client support team, and spending lesser, our rep is still able to perform any changes to our campaigns to help it perform better.   \nIf you are a client of theirs, and self serve I would recommend requesting working with their support team. They give you managed level of servicing without the premiums! It’s the best hack!",
+      "num_comments": 11,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Green-Yak3585",
+          "body": "Shill",
+          "score": 13,
+          "created_utc": 1797039205.0
+        },
+        {
+          "author": "PlasticLeading",
+          "body": "Either you’re naive and stupid or this is a terrible ad. Especially the part “without the premiums” - please give us your money and we can find a way to scam you. ",
+          "score": 9,
+          "created_utc": 1797039510.0
+        },
+        {
+          "author": "QuesoOverEverything",
+          "body": "Nice try lol ",
+          "score": 7,
+          "created_utc": 1797039279.0
+        },
+        {
+          "author": "AdTechGinger",
+          "body": "Wow, they figured out managed services! Welcome to 2013, gonna be a great year!",
+          "score": 7,
+          "created_utc": 1797040119.0
+        },
+        {
+          "author": "MalcolmButlersTruck",
+          "body": "Congrats on discovering comanaged service OP, it’s a beautiful thing ",
+          "score": 3,
+          "created_utc": 1797039224.0
+        },
+        {
+          "author": "ckossl",
+          "body": "Auditors have entered the chat. ",
+          "score": 3,
+          "created_utc": 1797039281.0
+        },
+        {
+          "author": "Weak-Scarcity5325",
+          "body": "is it the exclamation marks giving it away or the fact they called support tickets a hack",
+          "score": 1,
+          "created_utc": 1797053695.0
+        },
+        {
+          "author": "True_to_my_name",
+          "body": "Neither naive not stupid. And it’s not an ad for StackAdapt. Just a loophole that can benefit those with limited programmatic dollars and smaller teams. The name calling is unnecessary. ",
+          "score": 1,
+          "created_utc": 1797055192.0
+        },
+        {
+          "author": "True_to_my_name",
+          "body": "Like I said -we’re not managed. We’re self serve. ",
+          "score": 1,
+          "created_utc": 1797055305.0
+        },
+        {
+          "author": "True_to_my_name",
+          "body": "We’ve always been told that since we’re self serve our AM can’t make changes to anything or touch our campaigns. Turns out that’s not true. ",
+          "score": 1,
+          "created_utc": 1797055238.0
+        },
+        {
+          "author": "True_to_my_name",
+          "body": "Not calling support tickets a hack. We have a dedicated rep. We don’t use their support tickets. But our rep can still give us managed services without us being managed. ",
+          "score": 1,
+          "created_utc": 1797055126.0
+        }
+      ]
     }
   ]
 }
