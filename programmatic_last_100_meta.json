@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x2qznl",
-      "title": "A crowdsourced \"Open Allowlist\" on GitHub for local/quality publishers?",
-      "author": "mcpapaya",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x2qznl/a_crowdsourced_open_allowlist_on_github_for/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x2qznl/a_crowdsourced_open_allowlist_on_github_for/",
-      "created_utc": 1791668789.0,
-      "content": "Hey everyone,\n\nQuick thought experiment.\n\nWe all know the pain of domain allowlists.\n\nEvery agency and advertiser seems to maintain its own isolated spreadsheets. People regularly ask for (local) allowlists here, while others don't use proper allowlists at all or rely on blocklists only.\n\nSome proprietary solutions exist, but what about an open-source approach to help advertisers identify quality inventory, support local publishers, and reduce exposure to MFA sites?\n\nThe idea\n\nAn open-source GitHub repository containing local and quality domains, along with useful metadata (ads.txt status, verified publisher/entity, quality indicators, etc.).\n\nContribution\n\nStandard PRs (pull requests), with transparent review and approval processes.\n\nTransparency\n\nFull commit history, a public issue tracker, and a way to flag potentially problematic domains or MFA sites.\n\nConsumption\n\nHuman-readable data, machine-readable formats, and integrations with scripts, AI agents, or DSP workflows.\n\nA few questions for the community:\n\n1. Would you actually use a community-maintained GitHub feed in your DSP workflows, or would you only use it as an input for your own allowlists?\n\n2. What metadata would you consider essential? What would make you trust (or distrust) a domain entry?\n\n3. How would you approach governance and gatekeeping to prevent bad actors from approving their own domains?\n\n4. Is anyone already doing something similar in a lightweight, non-proprietary way?\n\nI'm particularly interested in the practical limitations and reasons why this wouldn't work.\n\nCurious to hear your thoughts!",
-      "num_comments": 1,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x31jxq",
       "title": "I Wanted to Know More Than Just How Much My Blog Ads Were Earning",
       "author": "pknerd",
@@ -1302,6 +1289,19 @@
       "created_utc": 1797038618.0,
       "content": "I’ve been a client of StackAdapt for a while. For the most part we operate in a very self-serve format. So my rep told me that StackAdapt is apparently divided into two teams for self serve clients - their core team which gives you access to an AE and an AM and their Client Support team. When we were with our AM (who was awesome tbh! - very strategic and sent some amazing reports), they told us they can’t make any changes or optimizations to our campaign because we were self serve. However, since moving to the client support team, and spending lesser, our rep is still able to perform any changes to our campaigns to help it perform better.   \nIf you are a client of theirs, and self serve I would recommend requesting working with their support team. They give you managed level of servicing without the premiums! It’s the best hack!",
       "num_comments": 11,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yjr8p6",
+      "title": "Looking for my next opportunity in Programmatic Advertising - Open to Relocating Anywhere in the World 🌍",
+      "author": "Possible_Eggplant_79",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yjr8p6/looking_for_my_next_opportunity_in_programmatic/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yjr8p6/looking_for_my_next_opportunity_in_programmatic/",
+      "created_utc": 1797154875.0,
+      "content": "Hey everyone!\n\nI'm currently working with a Big 6 agency in South Asia, with around 2 years of hands-on experience in Programmatic Advertising.\n\nOver this period, I've had the opportunity to work across DV360 and The Trade Desk, handling campaign execution, trading, optimization, troubleshooting, pacing and reporting. My experience spans YouTube, Display, Audio, Video, Programmatic Guaranteed, Direct Deals and Open Auction campaigns, with monthly budgets ranging from $300K+ to $500K+.\n\nBut I'm not just looking for another job or a change of company. I'm looking for an opportunity where I can learn, take ownership, solve problems, contribute ideas and grow alongside a team that's building something meaningful.\n\nI'm particularly interested in AdTech companies, DSPs, programmatic platforms, strategy and trading roles. I'm also eager to explore opportunities beyond traditional agency operations.\n\nA little about my flexibility: I'm based in South Asia, but I'm not limiting my search to any particular country, city or continent. If there's an opportunity where I can bring value to a team, I'm willing to pack my bags and relocate anywhere in the world.\n\nI may not have 5–10 years of experience, but what I can bring is genuine curiosity, strong determination, adaptability, a willingness to learn and the ability to put in smart, meaningful work. I'm comfortable stepping outside my comfort zone and earning my place through results.\n\nIf you're a recruiter, hiring manager, founder, or someone working in the AdTech/programmatic ecosystem and know of an opportunity, I'd genuinely love to connect.\n\nEven if there's no immediate opening, I'm always happy to connect with people in this industry, exchange knowledge and learn from their experiences.\n\nSometimes all someone needs is one opportunity to prove what they're capable of. I'm ready to make the most of mine.\n\nThanks for reading! 🤝",
+      "num_comments": 2,
       "over_18": false,
       "link_flair_text": null
     }
