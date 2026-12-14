@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-13T14:01:30.502563+00:00",
-    "total_posts": 2184,
-    "total_comments": 10744
+    "scrape_date": "2026-12-14T05:10:58.026025+00:00",
+    "total_posts": 2186,
+    "total_comments": 10755
   },
   "discussions": [
     {
@@ -96414,6 +96414,102 @@
           "body": "Haha fair enough! Just trying to put myself out there and find opportunities. Didn't realise I was sounding like a LinkedIn post. Anyway, appreciate the reality check!",
           "score": 2,
           "created_utc": 1797155938.0
+        }
+      ]
+    },
+    {
+      "id": "1yjxq9h",
+      "title": "What are the biggest challenges and opportunities in programmatic going into 2027?",
+      "author": "SupermarketOk8777",
+      "score": 4,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yjxq9h/what_are_the_biggest_challenges_and_opportunities/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yjxq9h/what_are_the_biggest_challenges_and_opportunities/",
+      "created_utc": 1797176341.0,
+      "content": "Curious to hear from people working in different parts of the programmatic ecosystem.\n\nWhat do you see as the biggest challenges facing the industry right now? Are there any emerging problems or opportunities that you think aren’t getting enough attention?\n\nIf you had the budget and resources to tackle only three things in 2027, what would you prioritize and why?\n\nAlso curious whether you think the industry is investing too much in certain areas while overlooking more fundamental problems.\n\nWould love to hear different perspectives, especially from people on the DSP, SSP, agency and publisher sides.",
+      "num_comments": 12,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "Biggest challenge in January is who am I going to let go on the ad ops team. Have to evaluate and cut 50% of them.  In case you’re wondering why, you guessed it AI. ",
+          "score": 7,
+          "created_utc": 1797177011.0
+        },
+        {
+          "author": "ItWillBFine69",
+          "body": "Competition w/ google, meta, amazon... Programmatic is hurting. Seems like stack adapt is doing well... But ask those at TTD for the general programtic state 🫣",
+          "score": 1,
+          "created_utc": 1797217675.0
+        },
+        {
+          "author": "Weak-Scarcity5325",
+          "body": "cutting 50% of ad ops right in Q1 sounds like a recipe for missed pacing issues when the automated rules inevitably misread a weird campaign setup",
+          "score": 5,
+          "created_utc": 1797184420.0
+        },
+        {
+          "author": "MashMeister",
+          "body": "where is AI helping you that much to cut half your people? Programmatic has been about automation for a while. I guess you can put the blame now on an inanimate object when it inevitably makes a massive mistake",
+          "score": 2,
+          "created_utc": 1797180090.0
+        },
+        {
+          "author": "xriddle",
+          "body": "Care to elaborate with some detail if possible?",
+          "score": 1,
+          "created_utc": 1797177655.0
+        },
+        {
+          "author": "Available_Plant3712",
+          "body": "How",
+          "score": 1,
+          "created_utc": 1797191186.0
+        },
+        {
+          "author": "gravenbirdman",
+          "body": "That sucks, but as long as the remaining team gets raises and reassurance that there's a plan so they're not getting let go in the next wave, it's got to happen.\n\nNo one in adops doesn't see this coming.",
+          "score": 1,
+          "created_utc": 1797217949.0
+        },
+        {
+          "author": "EarthPrimer",
+          "body": "That sounds like a good business decision that will help with overall quality",
+          "score": -1,
+          "created_utc": 1797178562.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "Had this discussion many times. Lost that battle. Revenue is down so difficult to build a case. It can potentially increase near end of March. But gotta trim unfortunately. Any reporting, marketing needed can be replaced by AI basically. \n\nPlus side, i get a raise and additional vacation time. ",
+          "score": 2,
+          "created_utc": 1797191895.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "No raises unfortunately. ",
+          "score": 1,
+          "created_utc": 1797218266.0
+        }
+      ]
+    },
+    {
+      "id": "1yjygap",
+      "title": "Is part-time or freelance programmatic work actually a thing?",
+      "author": "Vegetable-Tax-2803",
+      "score": 3,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yjygap/is_parttime_or_freelance_programmatic_work/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yjygap/is_parttime_or_freelance_programmatic_work/",
+      "created_utc": 1797178245.0,
+      "content": "Hey everyone, hope you're all well.\n\nI currently work in programmatic on the agency side. I'm pretty happy in my role, but I'm looking for something part-time on the side to expand my portfolio and make some extra cash.\n\nI've been browsing platforms like Upwork, but I can't find anything programmatic-related. It looks like the only programmatic roles out there are full-time jobs at agencies.\n\nHas anyone here managed to make it work? Where did you find your clients? Or is freelance programmatic just not really a thing, and I'm wasting my time?\n\n  \nThanks :)",
+      "num_comments": 2,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Fragrant_Service_855",
+          "body": "+1 - Hardly see some project in some freelance platforms...1nce in 3 months....it's the right time to move to different skill?",
+          "score": 2,
+          "created_utc": 1797185200.0
         }
       ]
     }

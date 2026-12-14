@@ -6,32 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x31jxq",
-      "title": "I Wanted to Know More Than Just How Much My Blog Ads Were Earning",
-      "author": "pknerd",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x31jxq/i_wanted_to_know_more_than_just_how_much_my_blog/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x31jxq/i_wanted_to_know_more_than_just_how_much_my_blog/",
-      "created_utc": 1791702453.0,
-      "content": "I use **BuySellAds** on my blog.\n\nWhile I could see how much the ads were earning, I wanted a bit more insight into their actual performance:\n\n\\- Which pages generate the most ad impressions and clicks?  \n\\- Which placements perform better?  \n\\- Which creatives are getting clicked?  \n\\- What does the CTR look like over time?  \n\\- So I decided to track these things myself.\n\nI used Google Tag Manager aka GTM to track ad impressions and clicks, GA4 to collect the data, and Looker Studio to build a dashboard around it.\n\nNow I can see ad performance by page, placement, and creative instead of looking at revenue alone.\n\nI wrote a short post about why I built it and the steps involved. Click here to [read](https://blog.adnansiddiqi.me/building-a-buysellads-performance-dashboard-with-ga4-and-looker-studio/).",
-      "num_comments": 0,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
-      "id": "1x367kj",
-      "title": "Do Small and Mid-Sized Agencies Outsource Programmatic Operations?",
-      "author": "Possible_Eggplant_79",
-      "score": 2,
-      "url": "https://i.redd.it/os0nr1ddttuh1.jpeg",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x367kj/do_small_and_midsized_agencies_outsource/",
-      "created_utc": 1791719301.0,
-      "content": "Hey everyone! I'm curious about how small and mid-sized agencies manage programmatic campaigns across platform like DV360.\n\nDo agencies with limited in-house teams outsource campaign setup, trafficking, optimization, pacing, and reporting to third-party programmatic ops providers?\n\nFor those with experience:\n\n\\- Is outsourcing common among agencies with fewer than 50 employees?\n\n\\- What are the biggest challenges with in-house execution?\n\n\\- Would agencies consider external ops support for overflow or cost efficiency?\n\nWould love to hear insights from agency owners and programmatic traders. Is there a genuine demand for third-party programmatic operations?",
-      "num_comments": 2,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x3zog8",
       "title": "Role in Programmatic",
       "author": "Vaibs651",
@@ -1301,6 +1275,32 @@
       "permalink": "https://www.reddit.com/r/programmatic/comments/1yjr8p6/looking_for_my_next_opportunity_in_programmatic/",
       "created_utc": 1797154875.0,
       "content": "Hey everyone!\n\nI'm currently working with a Big 6 agency in South Asia, with around 2 years of hands-on experience in Programmatic Advertising.\n\nOver this period, I've had the opportunity to work across DV360 and The Trade Desk, handling campaign execution, trading, optimization, troubleshooting, pacing and reporting. My experience spans YouTube, Display, Audio, Video, Programmatic Guaranteed, Direct Deals and Open Auction campaigns, with monthly budgets ranging from $300K+ to $500K+.\n\nBut I'm not just looking for another job or a change of company. I'm looking for an opportunity where I can learn, take ownership, solve problems, contribute ideas and grow alongside a team that's building something meaningful.\n\nI'm particularly interested in AdTech companies, DSPs, programmatic platforms, strategy and trading roles. I'm also eager to explore opportunities beyond traditional agency operations.\n\nA little about my flexibility: I'm based in South Asia, but I'm not limiting my search to any particular country, city or continent. If there's an opportunity where I can bring value to a team, I'm willing to pack my bags and relocate anywhere in the world.\n\nI may not have 5–10 years of experience, but what I can bring is genuine curiosity, strong determination, adaptability, a willingness to learn and the ability to put in smart, meaningful work. I'm comfortable stepping outside my comfort zone and earning my place through results.\n\nIf you're a recruiter, hiring manager, founder, or someone working in the AdTech/programmatic ecosystem and know of an opportunity, I'd genuinely love to connect.\n\nEven if there's no immediate opening, I'm always happy to connect with people in this industry, exchange knowledge and learn from their experiences.\n\nSometimes all someone needs is one opportunity to prove what they're capable of. I'm ready to make the most of mine.\n\nThanks for reading! 🤝",
+      "num_comments": 2,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yjxq9h",
+      "title": "What are the biggest challenges and opportunities in programmatic going into 2027?",
+      "author": "SupermarketOk8777",
+      "score": 4,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yjxq9h/what_are_the_biggest_challenges_and_opportunities/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yjxq9h/what_are_the_biggest_challenges_and_opportunities/",
+      "created_utc": 1797176341.0,
+      "content": "Curious to hear from people working in different parts of the programmatic ecosystem.\n\nWhat do you see as the biggest challenges facing the industry right now? Are there any emerging problems or opportunities that you think aren’t getting enough attention?\n\nIf you had the budget and resources to tackle only three things in 2027, what would you prioritize and why?\n\nAlso curious whether you think the industry is investing too much in certain areas while overlooking more fundamental problems.\n\nWould love to hear different perspectives, especially from people on the DSP, SSP, agency and publisher sides.",
+      "num_comments": 12,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yjygap",
+      "title": "Is part-time or freelance programmatic work actually a thing?",
+      "author": "Vegetable-Tax-2803",
+      "score": 3,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yjygap/is_parttime_or_freelance_programmatic_work/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yjygap/is_parttime_or_freelance_programmatic_work/",
+      "created_utc": 1797178245.0,
+      "content": "Hey everyone, hope you're all well.\n\nI currently work in programmatic on the agency side. I'm pretty happy in my role, but I'm looking for something part-time on the side to expand my portfolio and make some extra cash.\n\nI've been browsing platforms like Upwork, but I can't find anything programmatic-related. It looks like the only programmatic roles out there are full-time jobs at agencies.\n\nHas anyone here managed to make it work? Where did you find your clients? Or is freelance programmatic just not really a thing, and I'm wasting my time?\n\n  \nThanks :)",
       "num_comments": 2,
       "over_18": false,
       "link_flair_text": null
