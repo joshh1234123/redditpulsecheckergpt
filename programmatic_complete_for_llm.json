@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-14T05:10:58.026025+00:00",
-    "total_posts": 2186,
+    "scrape_date": "2026-12-14T23:04:29.112890+00:00",
+    "total_posts": 2188,
     "total_comments": 10755
   },
   "discussions": [
@@ -96512,6 +96512,34 @@
           "created_utc": 1797185200.0
         }
       ]
+    },
+    {
+      "id": "1ykiaos",
+      "title": "We analyzed eCPM by impression position across 20 large publishers. The 30th ad in a visit is worth 37% less than the 2nd.",
+      "author": "KueezOfficial",
+      "score": 2,
+      "url": "https://i.redd.it/eae51d0pnh7i1.png",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ykiaos/we_analyzed_ecpm_by_impression_position_across_20/",
+      "created_utc": 1797238259.0,
+      "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1ykor12",
+      "title": "I built a free monthly audit of ads.txt vs sellers.json across 16k top sites. Looking for people to tear the method apart",
+      "author": "AlexRDR99",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ykor12/i_built_a_free_monthly_audit_of_adstxt_vs/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ykor12/i_built_a_free_monthly_audit_of_adstxt_vs/",
+      "created_utc": 1797259794.0,
+      "content": "I work on the sell side in Spain: publisher ops, SSP relationships, the usual ads.txt cleanups. A few months ago I got tired of checking files one domain at a time and built Supply Ledger.\n\nEvery month a crawler reads the ads.txt of the CrUX top sites in Spain, France, Italy, the US and the UK (Germany joins in January), 16,279 domains in the last run, and checks every line against the sellers.json of the 140 ad systems they declare most. Free, no signup, no ads, data under CC BY 4.0.\n\nWhat the December snapshot shows, averaged across the five markets:\n\n\\- 26% of ads.txt lines name a seller ID that the ad system's own sellers.json doesn't list.  \n\\- 55% of the DIRECT lines we can verify point to another company's account: listed as INTERMEDIARY, or as BOTH with a domain that is neither the site nor its OWNERDOMAIN/MANAGERDOMAIN. Google Open Bidding is left out.  \n\\- One SSP account is declared DIRECT on 1,370 of the 4,315 top sites with a valid ads.txt.\n\nThere's also a checker: paste a domain or a whole file and you get every line checked, a score, a corrected file, and the sellers.json contact of each ad system that's causing problems.\n\nPublic launch is planned for Q1. Before that I'd rather hear what's wrong with it here than from a vendor's legal team. Where I'd most like pushback:\n\n1. \\*\\*The false DIRECT rule.\\*\\* INTERMEDIARY, or BOTH with a foreign domain. Too strict for sales houses and groups? Too lenient anywhere?  \n2. \\*\\*Ghost lines.\\*\\* A seller ID missing from sellers.json counts as authorizing nobody. Some SSPs publish partial files. How do you treat those?  \n3. \\*\\*Mass DIRECT.\\*\\* The same DIRECT account on 100+ unrelated top sites, flagged even when sellers.json says PUBLISHER. Useful signal or noise?  \n4. \\*\\*Buy side.\\*\\* Would you use any of this, and what's missing for it to be worth your time?  \n5. \\*\\*Your own files.\\*\\* Anything the checker gets wrong on a domain you know well.\n\nMethod, with every rule and its date: https://supply-ledger.org/method/  \nSite: https://supply-ledger.org",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }
