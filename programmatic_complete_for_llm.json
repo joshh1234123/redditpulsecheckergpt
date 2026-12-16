@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-16T07:50:46.744901+00:00",
-    "total_posts": 2189,
-    "total_comments": 10757
+    "scrape_date": "2026-12-16T18:34:30.319925+00:00",
+    "total_posts": 2192,
+    "total_comments": 10770
   },
   "discussions": [
     {
@@ -96565,6 +96565,128 @@
           "body": "Lol the fact that you care so much that you come here for advice. Bro get a life. Its a job and they wont give you a cent extra if the. Campaign does the best possible performance. Do all the basic shit and talk your google rep. ",
           "score": 0,
           "created_utc": 1797397211.0
+        }
+      ]
+    },
+    {
+      "id": "1ym5bm6",
+      "title": "I've released and open source MCP for Google Ad Manager!",
+      "author": "Peters_Jakob",
+      "score": 2,
+      "url": "https://v.redd.it/zhoh8kwh1w7i1",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym5bm6/ive_released_and_open_source_mcp_for_google_ad/",
+      "created_utc": 1797412341.0,
+      "content": "V1.1.0 is officially released and live! Repo link: [https://github.com/Jakob-Peters/google-ad-manager-mcp](https://github.com/Jakob-Peters/google-ad-manager-mcp)  \n  \nIt's an open-sourced an MCP server for Google Ad Manager and you can ask your ad server in plain language:  \n→ \"What's the status on this order?\"  \n→ \"Why isn't this line item delivering?\"  \n→ \"Can we sell 2M impressions next month?\"  \n→ \"Are our floors too low on mobile?\"  \n  \nAnd since v1.1.0, act on the answer: book an IO, change a line item, upload and attach creatives, adjust floors and key-values. And early Christmas present from my end 🙌🏻  \n  \nWrites are off by default. When they're on, every change is planned first, shown field by field, confirmed by you, then read back and verified. Anything can be undone, and an audit trail can log every call. You choose how it confirms and how much it reports.  \n  \nBefore release I ran 172 AI-agent tests on real and deliberately broken insertion orders: 685 writes on a test network, 1,267 graded checks. The testing is documented in the repo.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1ym78bb",
+      "title": "Are you seeing more UA advertisers working with studios lately?",
+      "author": "Far-Possession-7314",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "created_utc": 1797419850.0,
+      "content": "Lately, in conversations I’ve been having with studios, a recurring theme keeps coming up: a noticeable share of their advertisers are no longer just classic brand awareness campaigns, but actual User Acquisition (UA) and performance-driven companies.\n\nIt feels like more UA teams are starting to view studios as a viable acquisition channel rather than purely a top-of-funnel branding play.\n\nAre you seeing the same trend on your end?",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Jackescalator",
+          "body": "What's a studio in this context?",
+          "score": 1,
+          "created_utc": 1797420912.0
+        }
+      ]
+    },
+    {
+      "id": "1ym7quz",
+      "title": "What percentage of programmatic advertising do you think is actually fraudulent?",
+      "author": "SupermarketOk8777",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "created_utc": 1797421737.0,
+      "content": "For those working in programmatic advertising, if you had to take a wild guess, what percentage of the entire industry do you think is affected by ad fraud?  \nI’m not necessarily talking about the officially reported IVT rates, but the actual scale of fraud, including sophisticated schemes that existing detection systems fail to catch.\n\nMy personal guess would be 30% or higher, but I’m curious whether others in the industry think that’s too high or actually conservative. \n\nHow much of the money flowing through the programmatic ecosystem do you think is genuinely reaching real audiences through legitimate inventory?\n\nWould love to hear some candid opinions from people working on both the buy and sell sides.",
+      "num_comments": 12,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "hscbaj",
+          "body": "Yes",
+          "score": 16,
+          "created_utc": 1797422528.0
+        },
+        {
+          "author": "NoReason455",
+          "body": "About 50%\n\nWe have publishers in our network that have high traffic and near perfect numbers when it comes to brand safety, KPIs, IAS or DoubleVerify numbers.\n\nHowever nobody knows these sites, the content is certainly AI generated and no human would take any joy from reading it.....",
+          "score": 9,
+          "created_utc": 1797425978.0
+        },
+        {
+          "author": "jsut_",
+          "body": "> \nwhat percentage of the entire industry do you think is affected by ad fraud?\n\n100% are affected by it. The whole ecosystem is warped by its existence, so everyone is affected by it. How it affects publishers, buyers and users are all different, but they are all affected",
+          "score": 3,
+          "created_utc": 1797431104.0
+        },
+        {
+          "author": "Newbie10011001",
+          "body": "70% + ",
+          "score": 3,
+          "created_utc": 1797438475.0
+        },
+        {
+          "author": "danie-l",
+          "body": "Display 1 to 10%. Video? 10 to 20%  \nCTV outside the big players? 30 to 70%",
+          "score": 2,
+          "created_utc": 1797439221.0
+        },
+        {
+          "author": "gravenbirdman",
+          "body": "Brands can't trust agencies can't trust DSPs can't trust SSPs can't trust publishers.\n\nYet the answer is still \"not enough fraud to stop\"",
+          "score": 1,
+          "created_utc": 1797444766.0
+        },
+        {
+          "author": "Actual__Wizard",
+          "body": "80%  honestly.",
+          "score": 1,
+          "created_utc": 1797445253.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "0%-4% when I trust double verify reporting.",
+          "score": 0,
+          "created_utc": 1797422825.0
+        },
+        {
+          "author": "ladipn",
+          "body": "Yes x2",
+          "score": 8,
+          "created_utc": 1797422837.0
+        },
+        {
+          "author": "SupermarketOk8777",
+          "body": "is that a “30% sounds about right” kind of yes, or a “it’s much worse than you think” kind of yes?",
+          "score": 0,
+          "created_utc": 1797425505.0
+        },
+        {
+          "author": "Actual__Wizard",
+          "body": "You mean when you look at a report of some totally crooked company that is rubber stamping bot traffic?\n\nLegitimately the only thing more crooked than the current ad tech industry is the megatron crooked companies that charge money to pretend that bot traffic is legitimate.\n\nWe knew we were passed 60% robots before LLM tech came to town!\n\nI've seen how traffic in a members area behaves (payment required to be there and we're not botting ourselves)!\n\nAd traffic feels like it's 98% fake these days!\n\nI get that some of it is \"accidental clicks/taps,\" but wowzers is it truly bad quality!",
+          "score": 1,
+          "created_utc": 1797445290.0
+        },
+        {
+          "author": "hscbaj",
+          "body": "Correct ",
+          "score": 3,
+          "created_utc": 1797427496.0
         }
       ]
     }

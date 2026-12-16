@@ -6,45 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x4zkt4",
-      "title": "Recommendation",
-      "author": "Queasy_Swimmer7914",
-      "score": 0,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x4zkt4/recommendation/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x4zkt4/recommendation/",
-      "created_utc": 1791905019.0,
-      "content": " I’m running ads  for a client  on taboola , but we’re searching for other platforms that have the same traffic as taboola or better . Geo USA . Vertical : finance ",
-      "num_comments": 8,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
-      "id": "1x55nc2",
-      "title": "Programmatic Ad Sales",
-      "author": "coyotetex",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x55nc2/programmatic_ad_sales/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x55nc2/programmatic_ad_sales/",
-      "created_utc": 1791918395.0,
-      "content": "We run a walled garden ad network that reaches 400,000 real estate agents inside the software they must use to transact homes. I have about 5M ad impressions a month that are unsold and we've had a couple of national advertisers run banners and get really strong results. \n\nAll of my ad sales team is focused on local advertisers and I'm trying to figure out how reach more national B2B brands who would be interested in our inventory. It's 100% above the fold, no bots, validated identity ad inventory. Would appreciate any advice.",
-      "num_comments": 0,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
-      "id": "1x5f40v",
-      "title": "What does the affiliate model and programmatic advertising difference",
-      "author": "AbdullahS_",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x5f40v/what_does_the_affiliate_model_and_programmatic/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x5f40v/what_does_the_affiliate_model_and_programmatic/",
-      "created_utc": 1791942986.0,
-      "content": "I have heard the programmatic is not that much accepted in market so reseller (of agency who owns DSP) use the word affiliate to market it. Is it right?",
-      "num_comments": 0,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x6iuyu",
       "title": "Diagnose Before You Optimize: Smarter Revenue Decisions with Insights and AI",
       "author": "TechyRuben",
@@ -1302,6 +1263,45 @@
       "created_utc": 1797373469.0,
       "content": "&#x200B;\n\nHey everyone,\n\nI'm currently running Consideration and Purchase campaigns on DV360 for a jewellery brand in Canada, but we're struggling to achieve a good CPA across several tactics, particularly third-party audiences and Lookalike (LAL) audiences.\n\nI'd love to hear from people who have hands-on experience running DV360 campaigns for jewellery or similar e-commerce/luxury retail brands.\n\nA few things I'd specifically like some guidance on:\n\n1. Which audience strategies have worked best for driving actual purchases at a lower CPA? Are first-party audiences, custom intent, in-market or contextual targeting performing better than third-party and LAL audiences?\n\n2. Have you seen better results using purchaser-based LALs or specific customer segments, such as high-value purchasers?\n\n3. What bidding strategies have worked best for Purchase campaigns? Have you had success with automated bidding or tCPA?\n\n4. Does Dynamic Remarketing significantly improve purchase performance for jewellery brands?\n\n5. Are there any specific targeting, optimization or campaign setup strategies that you would recommend for the Canadian market?\n\nI'm particularly interested in learning what has actually worked in live campaigns.\n\nIf you've managed jewellery, fashion, luxury retail or similar e-commerce campaigns on DV360, I'd really appreciate your insights and recommendations.\n\nThanks in advance!",
       "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ym5bm6",
+      "title": "I've released and open source MCP for Google Ad Manager!",
+      "author": "Peters_Jakob",
+      "score": 2,
+      "url": "https://v.redd.it/zhoh8kwh1w7i1",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym5bm6/ive_released_and_open_source_mcp_for_google_ad/",
+      "created_utc": 1797412341.0,
+      "content": "V1.1.0 is officially released and live! Repo link: [https://github.com/Jakob-Peters/google-ad-manager-mcp](https://github.com/Jakob-Peters/google-ad-manager-mcp)  \n  \nIt's an open-sourced an MCP server for Google Ad Manager and you can ask your ad server in plain language:  \n→ \"What's the status on this order?\"  \n→ \"Why isn't this line item delivering?\"  \n→ \"Can we sell 2M impressions next month?\"  \n→ \"Are our floors too low on mobile?\"  \n  \nAnd since v1.1.0, act on the answer: book an IO, change a line item, upload and attach creatives, adjust floors and key-values. And early Christmas present from my end 🙌🏻  \n  \nWrites are off by default. When they're on, every change is planned first, shown field by field, confirmed by you, then read back and verified. Anything can be undone, and an audit trail can log every call. You choose how it confirms and how much it reports.  \n  \nBefore release I ran 172 AI-agent tests on real and deliberately broken insertion orders: 685 writes on a test network, 1,267 graded checks. The testing is documented in the repo.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ym78bb",
+      "title": "Are you seeing more UA advertisers working with studios lately?",
+      "author": "Far-Possession-7314",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "created_utc": 1797419850.0,
+      "content": "Lately, in conversations I’ve been having with studios, a recurring theme keeps coming up: a noticeable share of their advertisers are no longer just classic brand awareness campaigns, but actual User Acquisition (UA) and performance-driven companies.\n\nIt feels like more UA teams are starting to view studios as a viable acquisition channel rather than purely a top-of-funnel branding play.\n\nAre you seeing the same trend on your end?",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ym7quz",
+      "title": "What percentage of programmatic advertising do you think is actually fraudulent?",
+      "author": "SupermarketOk8777",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "created_utc": 1797421737.0,
+      "content": "For those working in programmatic advertising, if you had to take a wild guess, what percentage of the entire industry do you think is affected by ad fraud?  \nI’m not necessarily talking about the officially reported IVT rates, but the actual scale of fraud, including sophisticated schemes that existing detection systems fail to catch.\n\nMy personal guess would be 30% or higher, but I’m curious whether others in the industry think that’s too high or actually conservative. \n\nHow much of the money flowing through the programmatic ecosystem do you think is genuinely reaching real audiences through legitimate inventory?\n\nWould love to hear some candid opinions from people working on both the buy and sell sides.",
+      "num_comments": 12,
       "over_18": false,
       "link_flair_text": null
     }

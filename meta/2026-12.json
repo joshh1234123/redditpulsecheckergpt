@@ -329,6 +329,51 @@
       "link_flair_text": null,
       "thread_id": "1ylt6hj",
       "thread_path": "1ylt6hj.json"
+    },
+    {
+      "id": "1ym5bm6",
+      "title": "I've released and open source MCP for Google Ad Manager!",
+      "author": "Peters_Jakob",
+      "score": 2,
+      "url": "https://v.redd.it/zhoh8kwh1w7i1",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym5bm6/ive_released_and_open_source_mcp_for_google_ad/",
+      "created_utc": 1797412341.0,
+      "content": "V1.1.0 is officially released and live! Repo link: [https://github.com/Jakob-Peters/google-ad-manager-mcp](https://github.com/Jakob-Peters/google-ad-manager-mcp)  \n  \nIt's an open-sourced an MCP server for Google Ad Manager and you can ask your ad server in plain language:  \n→ \"What's the status on this order?\"  \n→ \"Why isn't this line item delivering?\"  \n→ \"Can we sell 2M impressions next month?\"  \n→ \"Are our floors too low on mobile?\"  \n  \nAnd since v1.1.0, act on the answer: book an IO, change a line item, upload and attach creatives, adjust floors and key-values. And early Christmas present from my end 🙌🏻  \n  \nWrites are off by default. When they're on, every change is planned first, shown field by field, confirmed by you, then read back and verified. Anything can be undone, and an audit trail can log every call. You choose how it confirms and how much it reports.  \n  \nBefore release I ran 172 AI-agent tests on real and deliberately broken insertion orders: 685 writes on a test network, 1,267 graded checks. The testing is documented in the repo.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1ym5bm6",
+      "thread_path": "1ym5bm6.json"
+    },
+    {
+      "id": "1ym78bb",
+      "title": "Are you seeing more UA advertisers working with studios lately?",
+      "author": "Far-Possession-7314",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym78bb/are_you_seeing_more_ua_advertisers_working_with/",
+      "created_utc": 1797419850.0,
+      "content": "Lately, in conversations I’ve been having with studios, a recurring theme keeps coming up: a noticeable share of their advertisers are no longer just classic brand awareness campaigns, but actual User Acquisition (UA) and performance-driven companies.\n\nIt feels like more UA teams are starting to view studios as a viable acquisition channel rather than purely a top-of-funnel branding play.\n\nAre you seeing the same trend on your end?",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1ym78bb",
+      "thread_path": "1ym78bb.json"
+    },
+    {
+      "id": "1ym7quz",
+      "title": "What percentage of programmatic advertising do you think is actually fraudulent?",
+      "author": "SupermarketOk8777",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ym7quz/what_percentage_of_programmatic_advertising_do/",
+      "created_utc": 1797421737.0,
+      "content": "For those working in programmatic advertising, if you had to take a wild guess, what percentage of the entire industry do you think is affected by ad fraud?  \nI’m not necessarily talking about the officially reported IVT rates, but the actual scale of fraud, including sophisticated schemes that existing detection systems fail to catch.\n\nMy personal guess would be 30% or higher, but I’m curious whether others in the industry think that’s too high or actually conservative. \n\nHow much of the money flowing through the programmatic ecosystem do you think is genuinely reaching real audiences through legitimate inventory?\n\nWould love to hear some candid opinions from people working on both the buy and sell sides.",
+      "num_comments": 12,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1ym7quz",
+      "thread_path": "1ym7quz.json"
     }
   ]
 }
