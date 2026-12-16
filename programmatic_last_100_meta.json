@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x4tuco",
-      "title": "Increase in sessions from creative swaps",
-      "author": "NMDigitaNinja",
-      "score": 2,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x4tuco/increase_in_sessions_from_creative_swaps/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x4tuco/increase_in_sessions_from_creative_swaps/",
-      "created_utc": 1791889995.0,
-      "content": "When we swap out creative for our clients, we see a high increase in sessions for that day which is most likely a result of platform /SSP QA.  Is there anyway to mitigate this so it does not skew data in analytics?",
-      "num_comments": 1,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x4zkt4",
       "title": "Recommendation",
       "author": "Queasy_Swimmer7914",
@@ -1302,6 +1289,19 @@
       "created_utc": 1797259794.0,
       "content": "I work on the sell side in Spain: publisher ops, SSP relationships, the usual ads.txt cleanups. A few months ago I got tired of checking files one domain at a time and built Supply Ledger.\n\nEvery month a crawler reads the ads.txt of the CrUX top sites in Spain, France, Italy, the US and the UK (Germany joins in January), 16,279 domains in the last run, and checks every line against the sellers.json of the 140 ad systems they declare most. Free, no signup, no ads, data under CC BY 4.0.\n\nWhat the December snapshot shows, averaged across the five markets:\n\n\\- 26% of ads.txt lines name a seller ID that the ad system's own sellers.json doesn't list.  \n\\- 55% of the DIRECT lines we can verify point to another company's account: listed as INTERMEDIARY, or as BOTH with a domain that is neither the site nor its OWNERDOMAIN/MANAGERDOMAIN. Google Open Bidding is left out.  \n\\- One SSP account is declared DIRECT on 1,370 of the 4,315 top sites with a valid ads.txt.\n\nThere's also a checker: paste a domain or a whole file and you get every line checked, a score, a corrected file, and the sellers.json contact of each ad system that's causing problems.\n\nPublic launch is planned for Q1. Before that I'd rather hear what's wrong with it here than from a vendor's legal team. Where I'd most like pushback:\n\n1. \\*\\*The false DIRECT rule.\\*\\* INTERMEDIARY, or BOTH with a foreign domain. Too strict for sales houses and groups? Too lenient anywhere?  \n2. \\*\\*Ghost lines.\\*\\* A seller ID missing from sellers.json counts as authorizing nobody. Some SSPs publish partial files. How do you treat those?  \n3. \\*\\*Mass DIRECT.\\*\\* The same DIRECT account on 100+ unrelated top sites, flagged even when sellers.json says PUBLISHER. Useful signal or noise?  \n4. \\*\\*Buy side.\\*\\* Would you use any of this, and what's missing for it to be worth your time?  \n5. \\*\\*Your own files.\\*\\* Anything the checker gets wrong on a domain you know well.\n\nMethod, with every rule and its date: https://supply-ledger.org/method/  \nSite: https://supply-ledger.org",
       "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ylt6hj",
+      "title": "Need DV360 Optimization Advice – Jewellery Vertical | Canada | Consideration & Purchase Campaigns",
+      "author": "madhuitachi",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ylt6hj/need_dv360_optimization_advice_jewellery_vertical/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ylt6hj/need_dv360_optimization_advice_jewellery_vertical/",
+      "created_utc": 1797373469.0,
+      "content": "&#x200B;\n\nHey everyone,\n\nI'm currently running Consideration and Purchase campaigns on DV360 for a jewellery brand in Canada, but we're struggling to achieve a good CPA across several tactics, particularly third-party audiences and Lookalike (LAL) audiences.\n\nI'd love to hear from people who have hands-on experience running DV360 campaigns for jewellery or similar e-commerce/luxury retail brands.\n\nA few things I'd specifically like some guidance on:\n\n1. Which audience strategies have worked best for driving actual purchases at a lower CPA? Are first-party audiences, custom intent, in-market or contextual targeting performing better than third-party and LAL audiences?\n\n2. Have you seen better results using purchaser-based LALs or specific customer segments, such as high-value purchasers?\n\n3. What bidding strategies have worked best for Purchase campaigns? Have you had success with automated bidding or tCPA?\n\n4. Does Dynamic Remarketing significantly improve purchase performance for jewellery brands?\n\n5. Are there any specific targeting, optimization or campaign setup strategies that you would recommend for the Canadian market?\n\nI'm particularly interested in learning what has actually worked in live campaigns.\n\nIf you've managed jewellery, fashion, luxury retail or similar e-commerce campaigns on DV360, I'd really appreciate your insights and recommendations.\n\nThanks in advance!",
+      "num_comments": 3,
       "over_18": false,
       "link_flair_text": null
     }
