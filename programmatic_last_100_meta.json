@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x6iuyu",
-      "title": "Diagnose Before You Optimize: Smarter Revenue Decisions with Insights and AI",
-      "author": "TechyRuben",
-      "score": 1,
-      "url": "https://share.vidyard.com/watch/2gH8ir2w4sArNtFjUyoBkA",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x6iuyu/diagnose_before_you_optimize_smarter_revenue/",
-      "created_utc": 1792062754.0,
-      "content": "\n\nOpti Digital we recently had a webinar with Olly Aulakh, CRO, and Rob Beeler, CEO & founder of [Beeler.Tech](http://Beeler.Tech), about how publishers can better understand what is driving revenue changes before jumping into optimization.\n\nThey got into something I think a lot of publisher teams deal with: revenue moves, everyone starts looking for a quick fix, but the reason is not always obvious.\n\nSometimes it is demand. Sometimes traffic mix, content, UX or user behaviour are part of it too. The useful bit was seeing how those signals can be looked at together, so you can understand what is actually changing before making a call.\n\nThey also talked about spotting those shifts earlier, using AI to speed up the investigation, and testing changes rather than assuming that adding more ads or tweaking one lever will solve the problem.\n\nIn case anyone here finds this interesting, leaving the replay here: [https://lp.optidigital.com/diagnose-before-you-optimize-publisher-revenue](https://lp.optidigital.com/diagnose-before-you-optimize-publisher-revenue)\n\n😄 ",
-      "num_comments": 1,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x6to8h",
       "title": "What makes it worth hiring an in-house programmatic trader?",
       "author": "Possible_Eggplant_79",
@@ -1302,6 +1289,19 @@
       "created_utc": 1797421737.0,
       "content": "For those working in programmatic advertising, if you had to take a wild guess, what percentage of the entire industry do you think is affected by ad fraud?  \nI’m not necessarily talking about the officially reported IVT rates, but the actual scale of fraud, including sophisticated schemes that existing detection systems fail to catch.\n\nMy personal guess would be 30% or higher, but I’m curious whether others in the industry think that’s too high or actually conservative. \n\nHow much of the money flowing through the programmatic ecosystem do you think is genuinely reaching real audiences through legitimate inventory?\n\nWould love to hear some candid opinions from people working on both the buy and sell sides.",
       "num_comments": 12,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yn24yi",
+      "title": "Amazon DSP asking SSPs to remove all reseller supply? Anyone else get this notice?",
+      "author": "Upper_Permit_9824",
+      "score": 6,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yn24yi/amazon_dsp_asking_ssps_to_remove_all_reseller/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yn24yi/amazon_dsp_asking_ssps_to_remove_all_reseller/",
+      "created_utc": 1797512492.0,
+      "content": "Heard from an SSP partner that Amazon DSP (now DVA+) asked SSPs, effective last night, to stop sending them any reseller/indirect supply and only pass direct publisher inventory.  \nTrying to understand the actual scope:  \nHas anyone received this in writing from Amazon or their SSP rep?  \nHow is \"reseller\" being defined: ads.txt RESELLER lines, sellers.json INTERMEDIARY/BOTH, or schain with more than 1 node?  \nIs pub → SSP → Amazon (DIRECT in ads.txt, PUBLISHER in sellers.json) still fine, or are they treating SSPs themselves as a hop like TTD did with Kokai?  \nDoes this apply globally and across CTV, in-app and web, or only certain regions/formats?  \nAnyone seeing Amazon spend drop on indirect paths since yesterday?  \nNot finding anything public yet, so trying to figure out if this is official policy or an SSP-level interpretation. Appreciate any intel.",
+      "num_comments": 1,
       "over_18": false,
       "link_flair_text": null
     }

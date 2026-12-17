@@ -374,6 +374,21 @@
       "link_flair_text": null,
       "thread_id": "1ym7quz",
       "thread_path": "1ym7quz.json"
+    },
+    {
+      "id": "1yn24yi",
+      "title": "Amazon DSP asking SSPs to remove all reseller supply? Anyone else get this notice?",
+      "author": "Upper_Permit_9824",
+      "score": 6,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yn24yi/amazon_dsp_asking_ssps_to_remove_all_reseller/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yn24yi/amazon_dsp_asking_ssps_to_remove_all_reseller/",
+      "created_utc": 1797512492.0,
+      "content": "Heard from an SSP partner that Amazon DSP (now DVA+) asked SSPs, effective last night, to stop sending them any reseller/indirect supply and only pass direct publisher inventory.  \nTrying to understand the actual scope:  \nHas anyone received this in writing from Amazon or their SSP rep?  \nHow is \"reseller\" being defined: ads.txt RESELLER lines, sellers.json INTERMEDIARY/BOTH, or schain with more than 1 node?  \nIs pub → SSP → Amazon (DIRECT in ads.txt, PUBLISHER in sellers.json) still fine, or are they treating SSPs themselves as a hop like TTD did with Kokai?  \nDoes this apply globally and across CTV, in-app and web, or only certain regions/formats?  \nAnyone seeing Amazon spend drop on indirect paths since yesterday?  \nNot finding anything public yet, so trying to figure out if this is official policy or an SSP-level interpretation. Appreciate any intel.",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1yn24yi",
+      "thread_path": "1yn24yi.json"
     }
   ]
 }
