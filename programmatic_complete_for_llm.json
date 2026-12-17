@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-17T13:55:43.895487+00:00",
-    "total_posts": 2193,
-    "total_comments": 10771
+    "scrape_date": "2026-12-17T18:46:58.582880+00:00",
+    "total_posts": 2194,
+    "total_comments": 10778
   },
   "discussions": [
     {
@@ -96708,6 +96708,63 @@
           "body": "Can you post the email? Anonymized of course. I came across a similar issue.",
           "score": 1,
           "created_utc": 1797512727.0
+        }
+      ]
+    },
+    {
+      "id": "1yn3yru",
+      "title": "Growth Channel vs StackAdapt vs a TTD reseller for a 3-person team?",
+      "author": "AmoebaOwn9169",
+      "score": 5,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yn3yru/growth_channel_vs_stackadapt_vs_a_ttd_reseller/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yn3yru/growth_channel_vs_stackadapt_vs_a_ttd_reseller/",
+      "created_utc": 1797517691.0,
+      "content": "We're trying to bring programmatic in-house instead of running everything through an agency.\n\nThree people on the marketing team, roughly $15k/month across paid media, and nobody here is a programmatic expert.\n\nHere's what we actually need:\n\n\\- CTV and audio without juggling different platforms\n\n\\- No huge minimum spend just to get started\n\n\\- Self-serve, but with actual human support when something goes wrong\n\n\\- Clear platform, media and data costs\n\nStackAdapt is on our list. Growth Channel because of the no-minimum setup and self-serve + support options. A TTD reseller is the third option, although I'm less sure what we'd be paying for there.\n\nFor anyone running programmatic in-house, which route would you take with a team this small? Also, any hidden costs or limitations we should ask about before signing?",
+      "num_comments": 7,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "BurnerAcountInnit",
+          "body": "\"Self-serve, but with actual human support when something goes wrong\". I mainly work with DV360, but it requires some experience, and you get no support. Stackadapt may seem easier for someone with experience, which your team doesn't have, and their (human) support is the main USP. The only issue is CTV inventory, if that's your priority then TTD or DV360 for Youtube are the main DSPs, although in the USA their inventory is better than EMEA. Ask if you can get any other support for that spend, like AdOps and/or creative. ",
+          "score": 4,
+          "created_utc": 1797518942.0
+        },
+        {
+          "author": "Jackescalator",
+          "body": "Reseller for dv360 because it has YouTube as well ",
+          "score": 3,
+          "created_utc": 1797518179.0
+        },
+        {
+          "author": "Fearless_Parking_436",
+          "body": "What are you selling? If it’s anything regulated then find a partner.",
+          "score": 2,
+          "created_utc": 1797519336.0
+        },
+        {
+          "author": "SplungerPlunger",
+          "body": "Full disclosure I work at a TTD reseller. At 15k/mo across all paid media you're probably too small for most resellers right now, we all have minimums and your CTV/audio slice ends up pretty small once you split it across everything else you're running. I'd start self-serve\n\nWhoever you go with, ask how the fees actually work. Is it on top of media or baked into the CPM, and are data segments extra. Also ask if you can see which CTV apps your ads ran on, a lot of the cheap CTV out there is FAST channels and random long tail apps. And whether support is an actual person or a ticket queue, that one matters a lot more when nobody on the team is a programmatic person\n\nIf CTV ends up being a bigger chunk of budget later thats when a reseller starts making sense. How much of the 15k are you planning to move into programmatic?",
+          "score": 2,
+          "created_utc": 1797521389.0
+        },
+        {
+          "author": "RichConstruction4887",
+          "body": "You're also probably a bit too small for StackAdapt as well. They will pitch no minimums, no contracts but you'll have real limitations trying to access any premium inventory or use any of their \"special\" features even if your full $15k went to programmatic. Also, since their CPMs are \"blended\" with no transparency, you have to assume most of your budget will be spent on fees versus working media...until they can prove otherwise. Not sure about Growth Channel but I'm pretty sure they are an Omni-DSP provider which is just a fancy term for reseller. Dig into their fee structure and also understand whether you own your seat and data or you're just plugging into DSPs via their platform. ",
+          "score": 1,
+          "created_utc": 1797523882.0
+        },
+        {
+          "author": "Puzzleheaded_Side_50",
+          "body": "Have you considered Quantcast? Their Q+ solution is turn key. Feel free to DM me for contacts there.",
+          "score": 1,
+          "created_utc": 1797526242.0
+        },
+        {
+          "author": "cbakke",
+          "body": "How much of the 15k is search and social? You’re gonna need bigger budgets to access any meaningful programmatic supply.",
+          "score": 1,
+          "created_utc": 1797526479.0
         }
       ]
     }
