@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x72byf",
-      "title": "How is it that people still use Google, TTD and Amazon",
-      "author": "Rude-Listen-8616",
-      "score": 0,
-      "url": "https://new.adotat.com/p/discover-tech-spyware-ads-al-jazeera",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x72byf/how_is_it_that_people_still_use_google_ttd_and/",
-      "created_utc": 1792110989.0,
-      "content": "With all the news about fees, cheating, monopoly and now this.  Why are any buyers not just walking away.  I mean google delivering spyware.  ",
-      "num_comments": 11,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x7t5up",
       "title": "Do you still use media planning tools, or mainly rely on features within CM360 and DSPs?",
       "author": "maryna-gc",
@@ -1302,6 +1289,19 @@
       "created_utc": 1797517691.0,
       "content": "We're trying to bring programmatic in-house instead of running everything through an agency.\n\nThree people on the marketing team, roughly $15k/month across paid media, and nobody here is a programmatic expert.\n\nHere's what we actually need:\n\n\\- CTV and audio without juggling different platforms\n\n\\- No huge minimum spend just to get started\n\n\\- Self-serve, but with actual human support when something goes wrong\n\n\\- Clear platform, media and data costs\n\nStackAdapt is on our list. Growth Channel because of the no-minimum setup and self-serve + support options. A TTD reseller is the third option, although I'm less sure what we'd be paying for there.\n\nFor anyone running programmatic in-house, which route would you take with a team this small? Also, any hidden costs or limitations we should ask about before signing?",
       "num_comments": 7,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1ynmy0m",
+      "title": "Explain Containorization like I’m 5",
+      "author": "ProblemNo161",
+      "score": 4,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ynmy0m/explain_containorization_like_im_5/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ynmy0m/explain_containorization_like_im_5/",
+      "created_utc": 1797569325.0,
+      "content": "I’ve read enough to be halfway bought in on the concepts of SupplySide targeting. (Seller defined audiences , curation, etc whatever the latest term is)\n\nBut my next mountain to climb is understanding Containerization. Is it simply taking a robust algorithm typically utilized in a DSP and injecting it closer to the source. \n\nCan anyone explain this in a way where it makes sense. (And correct me on any inaccuracies above)\n\nChers,\n\n\\- Ad tech enthusiast ",
+      "num_comments": 0,
       "over_18": false,
       "link_flair_text": null
     }
