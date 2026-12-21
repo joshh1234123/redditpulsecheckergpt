@@ -1,0 +1,16 @@
+{
+  "id": "1yqblpn",
+  "thread_id": "1yqblpn",
+  "title": "GrowthChannel CTV buyers, can you see which streaming apps your ads ran on?",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1yqblpn/growthchannel_ctv_buyers_can_you_see_which/",
+  "created_utc": 1797871785.0,
+  "num_comments": 1,
+  "comments": [
+    {
+      "author": "ladipn",
+      "body": "Never used this but common for this level of granularity to be unavailable for such buys.\n\nYou typically need to go via a DSP to get such detail",
+      "score": 1,
+      "created_utc": 1797873526.0
+    }
+  ]
+}

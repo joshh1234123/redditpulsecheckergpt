@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1x7t5up",
-      "title": "Do you still use media planning tools, or mainly rely on features within CM360 and DSPs?",
-      "author": "maryna-gc",
-      "score": 1,
-      "url": "https://www.reddit.com/r/programmatic/comments/1x7t5up/do_you_still_use_media_planning_tools_or_mainly/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1x7t5up/do_you_still_use_media_planning_tools_or_mainly/",
-      "created_utc": 1792187654.0,
-      "content": "Or are you using sophisticated spreadsheets for all planning work? Looking for research insight here",
-      "num_comments": 1,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1x8mb8j",
       "title": "Sa 360",
       "author": "Queasy_Swimmer7914",
@@ -1302,6 +1289,19 @@
       "created_utc": 1797569325.0,
       "content": "I’ve read enough to be halfway bought in on the concepts of SupplySide targeting. (Seller defined audiences , curation, etc whatever the latest term is)\n\nBut my next mountain to climb is understanding Containerization. Is it simply taking a robust algorithm typically utilized in a DSP and injecting it closer to the source. \n\nCan anyone explain this in a way where it makes sense. (And correct me on any inaccuracies above)\n\nChers,\n\n\\- Ad tech enthusiast ",
       "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yqblpn",
+      "title": "GrowthChannel CTV buyers, can you see which streaming apps your ads ran on?",
+      "author": "vedantk21",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yqblpn/growthchannel_ctv_buyers_can_you_see_which/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqblpn/growthchannel_ctv_buyers_can_you_see_which/",
+      "created_utc": 1797871785.0,
+      "content": "Hulu, Sling, DIRECTV, etc. are all listed under the available CTV inventory but there's a difference between having access to those platforms and getting impressions on them.\n\nBefore putting a budget through GrowthChannel, I want to know how detailed the placement reporting gets.\n\nCan you pull actual app names with impressions and spend against each? Or does it only show the exchange/SSP the inventory came through?\n\nI'd want to know where the money went before judging the campaign on completion rates and CPMs",
+      "num_comments": 1,
       "over_18": false,
       "link_flair_text": null
     }

@@ -419,6 +419,21 @@
       "link_flair_text": null,
       "thread_id": "1ynmy0m",
       "thread_path": "1ynmy0m.json"
+    },
+    {
+      "id": "1yqblpn",
+      "title": "GrowthChannel CTV buyers, can you see which streaming apps your ads ran on?",
+      "author": "vedantk21",
+      "score": 2,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yqblpn/growthchannel_ctv_buyers_can_you_see_which/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqblpn/growthchannel_ctv_buyers_can_you_see_which/",
+      "created_utc": 1797871785.0,
+      "content": "Hulu, Sling, DIRECTV, etc. are all listed under the available CTV inventory but there's a difference between having access to those platforms and getting impressions on them.\n\nBefore putting a budget through GrowthChannel, I want to know how detailed the placement reporting gets.\n\nCan you pull actual app names with impressions and spend against each? Or does it only show the exchange/SSP the inventory came through?\n\nI'd want to know where the money went before judging the campaign on completion rates and CPMs",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1yqblpn",
+      "thread_path": "1yqblpn.json"
     }
   ]
 }
