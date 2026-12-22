@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-21T18:03:08.831934+00:00",
-    "total_posts": 2196,
+    "scrape_date": "2026-12-22T00:55:15.437965+00:00",
+    "total_posts": 2199,
     "total_comments": 10779
   },
   "discussions": [
@@ -96802,6 +96802,48 @@
           "created_utc": 1797873526.0
         }
       ]
+    },
+    {
+      "id": "1yqdmay",
+      "title": "Placements and the slots within them",
+      "author": "thenight817",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yqdmay/placements_and_the_slots_within_them/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqdmay/placements_and_the_slots_within_them/",
+      "created_utc": 1797876600.0,
+      "content": "Question for everyone about how to target the right ad SLOT within a placement/site.\n\n  \nWhen you're targeting a fairly large site, say a big news site.\n\n  \nYou can of course see targeting for \"site.com\" in your placement reports, but after that it's difficult to tell exactly WHERE within the site you are getting served.\n\n  \nHow do you hunt down/target EXACT placement slots you want to be on? Say I want to be in the middle of an article on the page. Not in a slideshow. Not pre-roll for a video. Not side-bar navigation. I think my best readers are finding my content basically embedded within an article.\n\n  \nWhat I've setup so far as the lightest touch & highest \"funnel\" optimization point is \"engagement\" and readership on my site.\n\n  \nSo when I target a generic site like [yahoo.com](http://yahoo.com), I got like 50+ ad slots to probably show up in. If I setup my pixel for \"engagements\" - I am essentially filtering my conversions for people who actually read my article. Conversions come far after, and it's just not enough volume for the algorithm to sit there and chew on 50 ad slots with the data. Instead, by optimizing for \"readers\" I can as cheaply as possible give the algorithm a clue as to what ad slots = readers. \n\n  \nThis is my current (possibly flawed) methodology to locate ad slots I WANT within big placements, and to do it as efficiently as possible.\n\n  \nOutside of the leakiness of bots being able to fake engagement and/or me ending up with a bunch of tire-kicker readers, thoughts on the method?\n\n  \n",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1yqenjf",
+      "title": "With 2026 coming to a close overall CPMs are moving up again but the recovery isn't quite the same across the market.",
+      "author": "DataBeat_adtech",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yqenjf/with_2026_coming_to_a_close_overall_cpms_are/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqenjf/with_2026_coming_to_a_close_overall_cpms_are/",
+      "created_utc": 1797879086.0,
+      "content": "With the year almost wrapping up, we took another look at how the U.S. programmatic market performed in November. And there's quite a bit worth looking at this time. Both Display and Video CPMs moved up, unlike October when the two were going in opposite directions and pretty much offsetting each other.\n\nBut here's where the numbers get a little interesting. So, starting with the numbers, overall CPMs were up 9.8% MoM. Display saw a 22.0% jump & Video was up 7.9%. Fill rates also increased by 12.0%. That's a good monthly lift but the YoY numbers tell a slightly different story. If you look at the numbers, Video is up 33.7%, while Display is still 1.4% below last year. So yes, both formats had a better November, but Video has clearly been doing better over the longer term. \n\nA few other things we noticed while going through the report:\n\n* AdX had a pretty strong month, with CPMs up 39.7% MoM & 9.0% YoY. Prebid barely moved month over month, but its YoY growth was 35.4%, the highest among the major integrations. So, quite different trends here. AdX had a strong rebound in November, while Prebid's growth was spread across a wider pool of buyers.\n* EBDA & TAM also moved up, though there's a little more to those numbers. EBDA grew 25.4% MoM but was still down 15.9% YoY, with Index Exchange accounting for 87% of its volume. TAM was up 16.7% MoM & 21.6% YoY, but Amazon made up 95% of its volume. In both cases, most of the volume was coming from one partner.\n* Video had a similar split. Amazon held 30% of video share & its CPM was up 56% YoY. Ad Exchange had the larger share at 47%, but its CPM was down 16%. So while Video had a good YOY lift overall, the numbers look quite different when you break them down by partner.\n* Then there's Cyber Week. CPMs reached $1.74, up 2.8% YoY & pricing was 26% above normal days, peaking at $2.26 around Black Friday. Mobile was up 8.6% YoY & Web gained 2.5%, while CTV declined 12.9%. The holiday lift was there, but clearly not across every device.\n\nOn the traffic side, sessions were up 6.0% & active users grew 30.8%, while new users were down 9.9%. So most of that increase came from people who were already visiting. Engagement picked up too, with engaged sessions up 38.1% & the engagement rate rising 30.3%. We also saw AI referral sessions grow by 58%, although they still make up a small share of overall traffic.\n\nAnd that's what makes November interesting. The month saw better CPMs, fill rates & engagement, but the growth wasn't quite the same across formats and demand partners. Some saw a much bigger lift, while others were still catching up. As we close out the year, it's worth keeping an eye on where this growth is coming from and whether it continues into 2027.\n\nWe've covered these trends along with device and inventory performance, advertiser activity & bidder movements in our report.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1yqkyo8",
+      "title": "Change the name of Kokai before 2027 relaunch. Please!",
+      "author": "D_mactruck",
+      "score": 1,
+      "url": "http://Thetradedesk.com",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqkyo8/change_the_name_of_kokai_before_2027_relaunch/",
+      "created_utc": 1797895139.0,
+      "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }
