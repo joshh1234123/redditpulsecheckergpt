@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-22T00:55:15.437965+00:00",
-    "total_posts": 2199,
+    "scrape_date": "2026-12-22T07:13:42.066666+00:00",
+    "total_posts": 2200,
     "total_comments": 10779
   },
   "discussions": [
@@ -96840,6 +96840,20 @@
       "permalink": "https://www.reddit.com/r/programmatic/comments/1yqkyo8/change_the_name_of_kokai_before_2027_relaunch/",
       "created_utc": 1797895139.0,
       "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1yqo22k",
+      "title": "TTDstock reddit page",
+      "author": "ItWillBFine69",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yqo22k/ttdstock_reddit_page/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yqo22k/ttdstock_reddit_page/",
+      "created_utc": 1797903994.0,
+      "content": "What ever happened to that page? Are people still posting about the stock? I requested to join and supposedly got accepted, but I don't see any posts.",
       "num_comments": 0,
       "over_18": false,
       "link_flair_text": null,
