@@ -1,0 +1,28 @@
+{
+  "id": "1ysi6uj",
+  "thread_id": "1ysi6uj",
+  "title": "What is Programmatic Advertising in Digital Advertising ecosystem?",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1ysi6uj/what_is_programmatic_advertising_in_digital/",
+  "created_utc": 1798106044.0,
+  "num_comments": 4,
+  "comments": [
+    {
+      "author": "DonSalaam",
+      "body": "Traditional media buying requires the buyer and the seller to physically meet and sign contracts to secure inventory. Programmatic media buying is fully automated and the media buying happens in seconds using an auction model, where the highest bidder gets the inventory using real-time bidding.",
+      "score": 3,
+      "created_utc": 1798106864.0
+    },
+    {
+      "author": "Temporary_Visit4871",
+      "body": "This is correct.\n\nHowever, when I hear 99% of people talking about programmatic, they are referring to DSP - SSP open-ish web/app, so even if Google or Meta ads are bought programmatically, most people don't consider them to be programmatic ",
+      "score": 2,
+      "created_utc": 1798120815.0
+    },
+    {
+      "author": "DonSalaam",
+      "body": "Agreed. At the agency I work at, they refer to display advertising as programmatic.",
+      "score": 1,
+      "created_utc": 1798121431.0
+    }
+  ]
+}

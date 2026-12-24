@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-24T06:57:13.707457+00:00",
-    "total_posts": 2200,
-    "total_comments": 10779
+    "scrape_date": "2026-12-24T14:37:00.621659+00:00",
+    "total_posts": 2203,
+    "total_comments": 10785
   },
   "discussions": [
     {
@@ -96854,6 +96854,86 @@
       "permalink": "https://www.reddit.com/r/programmatic/comments/1yqo22k/ttdstock_reddit_page/",
       "created_utc": 1797903994.0,
       "content": "What ever happened to that page? Are people still posting about the stock? I requested to join and supposedly got accepted, but I don't see any posts.",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
+    },
+    {
+      "id": "1ysi6uj",
+      "title": "What is Programmatic Advertising in Digital Advertising ecosystem?",
+      "author": "Confident_Plane5693",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1ysi6uj/what_is_programmatic_advertising_in_digital/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ysi6uj/what_is_programmatic_advertising_in_digital/",
+      "created_utc": 1798106044.0,
+      "content": "For a person who has no advertising industry knowledge I would like to tell about programmatic advertising using a very simple example. Its like you book a hotel from a travel site and avoid trying to call individual hotels. That travel site then gathers all the information for you according to your demands and give you the hotels and handles your booking.\n\nProgrammatic works same for the ad spaces on the websites, apps and videos platforms. When somebody opens the page, an automatic auction occurs and it decide that which ad they will see based on each advertiser targeting and bidding.\n\nThis help brands reach a lot of audience without negotiating with any publisher. However it can have disadvantages too like invalid traffic, fake impressions and ad fraud.\n\nDo anyone have more views to share on this?",
+      "num_comments": 4,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "DonSalaam",
+          "body": "Traditional media buying requires the buyer and the seller to physically meet and sign contracts to secure inventory. Programmatic media buying is fully automated and the media buying happens in seconds using an auction model, where the highest bidder gets the inventory using real-time bidding.",
+          "score": 3,
+          "created_utc": 1798106864.0
+        },
+        {
+          "author": "Temporary_Visit4871",
+          "body": "This is correct.\n\nHowever, when I hear 99% of people talking about programmatic, they are referring to DSP - SSP open-ish web/app, so even if Google or Meta ads are bought programmatically, most people don't consider them to be programmatic ",
+          "score": 2,
+          "created_utc": 1798120815.0
+        },
+        {
+          "author": "DonSalaam",
+          "body": "Agreed. At the agency I work at, they refer to display advertising as programmatic.",
+          "score": 1,
+          "created_utc": 1798121431.0
+        }
+      ]
+    },
+    {
+      "id": "1yslqx4",
+      "title": "Casino programmatic ads",
+      "author": "Kooky-Platform-4582",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yslqx4/casino_programmatic_ads/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yslqx4/casino_programmatic_ads/",
+      "created_utc": 1798118988.0,
+      "content": "Hi, Everyone. I'm new to the programmatic word and I would be thankful for some insights regarding running ads for online casinos. Can you please advise which platforms are best suited for ads like this and have higher quality traffic.",
+      "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Fearless_Parking_436",
+          "body": "You buy the traffic. It’s as high quality as you buy it. But controlled verticals are different depending on geo. And what kind of ads do you want to run. Usually it makes sense to use specialised agencies for that. They use more than one dsp and have fast lane support to get your ads live. Also experience. Tradedesk is a bit gated but okay if you operate in 100% legal limits, same for amazon. Freewheel (or well beeswax) is probably the best bet if you are running a bit gray. I’ve heard good things about Adform.",
+          "score": 3,
+          "created_utc": 1798119597.0
+        },
+        {
+          "author": "EarthPrimer",
+          "body": "I’m think you should revisit your DSP / Programmatic 101 materials ",
+          "score": 2,
+          "created_utc": 1798120415.0
+        },
+        {
+          "author": "Fearless_Parking_436",
+          "body": "For quality - first define it for yourself or your agency. Then run your bought sites/apps through opensincira",
+          "score": 1,
+          "created_utc": 1798122702.0
+        }
+      ]
+    },
+    {
+      "id": "1ysn2bk",
+      "title": "How exactly is someone able to sell AI subscriptions for so cheap?",
+      "author": "mehdiweb",
+      "score": 1,
+      "url": "https://pnypo.shop/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1ysn2bk/how_exactly_is_someone_able_to_sell_ai/",
+      "created_utc": 1798122937.0,
+      "content": "i got a claude max from a russian site 3 weeks it’s been working well so far.  \nbut the more i use it the more i wonder how these accounts even exist. shared? enterprise? something else?",
       "num_comments": 0,
       "over_18": false,
       "link_flair_text": null,
