@@ -1,0 +1,16 @@
+{
+  "id": "1yvfw6w",
+  "thread_id": "1yvfw6w",
+  "title": "How do you guys ensure traffic quality in programmatic advertising and do you use any ad fraud detection tool and how do they actually work? Can someone explain?",
+  "permalink": "https://www.reddit.com/r/programmatic/comments/1yvfw6w/how_do_you_guys_ensure_traffic_quality_in/",
+  "created_utc": 1798444407.0,
+  "num_comments": 2,
+  "comments": [
+    {
+      "author": "Grouchy_Computer_410",
+      "body": "I start with pre-bid filtering to block known bots and suspicious inventory then monitor what happens after the impression. It helps to compare reports from your DSP with an independent verification provider because no single tool catches everything. ",
+      "score": 1,
+      "created_utc": 1798446709.0
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-28T02:34:35.375312+00:00",
-    "total_posts": 2204,
-    "total_comments": 10786
+    "scrape_date": "2026-12-28T10:41:53.949556+00:00",
+    "total_posts": 2206,
+    "total_comments": 10787
   },
   "discussions": [
     {
@@ -96959,6 +96959,41 @@
           "created_utc": 1798231490.0
         }
       ]
+    },
+    {
+      "id": "1yvfw6w",
+      "title": "How do you guys ensure traffic quality in programmatic advertising and do you use any ad fraud detection tool and how do they actually work? Can someone explain?",
+      "author": "Confident_Plane5693",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yvfw6w/how_do_you_guys_ensure_traffic_quality_in/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yvfw6w/how_do_you_guys_ensure_traffic_quality_in/",
+      "created_utc": 1798444407.0,
+      "content": "We all know that Programmatic Advertising is the automated buying and selling of digital ad space. Advertisers use software to buy the impressions rather than contacting the websites one by one. Through this you get scale, speed and good targeting but what you don't get automatically is the ad quality. Advertisers still need to monitor their ad placements, brand safety to make sure that real people get to see their ads.\n\nNow I am curious that how do advertisers ensure and check the traffic quality. Which ad fraud detection tools do you actually use and how effective they are in ensuring the traffic quality?",
+      "num_comments": 2,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Grouchy_Computer_410",
+          "body": "I start with pre-bid filtering to block known bots and suspicious inventory then monitor what happens after the impression. It helps to compare reports from your DSP with an independent verification provider because no single tool catches everything. ",
+          "score": 1,
+          "created_utc": 1798446709.0
+        }
+      ]
+    },
+    {
+      "id": "1yvgn4x",
+      "title": "How do I export HTML5 banner ZIPs with clickTag for The Trade Desk?",
+      "author": "Grouchy_Computer_410",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yvgn4x/how_do_i_export_html5_banner_zips_with_clicktag/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yvgn4x/how_do_i_export_html5_banner_zips_with_clicktag/",
+      "created_utc": 1798447112.0,
+      "content": "I'm the solo designer at a small agency. For our programmatic campaigns, it runs through The Trade Desk. I build in Google Web Designer, then patch the click code by hand.\n\nYet, our three sets got rejected this month:\n\n1. Used clickTag instead of clickTAG\n2. Had a hard-coded landing URL\n3. Lost its animation loop after I touched the code\n\nHow are you packaging TTD-ready ZIPs across multiple sizes without editing every index.html by hand?",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }
