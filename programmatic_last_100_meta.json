@@ -6,19 +6,6 @@
   },
   "discussions": [
     {
-      "id": "1xfv9tz",
-      "title": "For BDs, what's the most unhinged way you've dealt with an agency blocking spend?",
-      "author": "Working-Trifle-6352",
-      "score": 3,
-      "url": "https://www.reddit.com/r/programmatic/comments/1xfv9tz/for_bds_whats_the_most_unhinged_way_youve_dealt/",
-      "permalink": "https://www.reddit.com/r/programmatic/comments/1xfv9tz/for_bds_whats_the_most_unhinged_way_youve_dealt/",
-      "created_utc": 1793017274.0,
-      "content": "",
-      "num_comments": 4,
-      "over_18": false,
-      "link_flair_text": null
-    },
-    {
       "id": "1xg5yxr",
       "title": "Anyone else feel this way?",
       "author": "Programmatic-Dude",
@@ -1302,6 +1289,19 @@
       "created_utc": 1798447112.0,
       "content": "I'm the solo designer at a small agency. For our programmatic campaigns, it runs through The Trade Desk. I build in Google Web Designer, then patch the click code by hand.\n\nYet, our three sets got rejected this month:\n\n1. Used clickTag instead of clickTAG\n2. Had a hard-coded landing URL\n3. Lost its animation loop after I touched the code\n\nHow are you packaging TTD-ready ZIPs across multiple sizes without editing every index.html by hand?",
       "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null
+    },
+    {
+      "id": "1yw8prv",
+      "title": "Best Remote Experiences?",
+      "author": "PublicProcess9379",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yw8prv/best_remote_experiences/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yw8prv/best_remote_experiences/",
+      "created_utc": 1798525374.0,
+      "content": "Wondering what companies for programmatic jobs you guys have or had previously that were remote and aren’t very micromanaged. Feel like my current job is very much micromanaged and limited.",
+      "num_comments": 2,
       "over_18": false,
       "link_flair_text": null
     }

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-29T03:50:12.540421+00:00",
-    "total_posts": 2206,
-    "total_comments": 10787
+    "scrape_date": "2026-12-29T11:54:12.026782+00:00",
+    "total_posts": 2207,
+    "total_comments": 10789
   },
   "discussions": [
     {
@@ -96994,6 +96994,33 @@
       "over_18": false,
       "link_flair_text": null,
       "comments": []
+    },
+    {
+      "id": "1yw8prv",
+      "title": "Best Remote Experiences?",
+      "author": "PublicProcess9379",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yw8prv/best_remote_experiences/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yw8prv/best_remote_experiences/",
+      "created_utc": 1798525374.0,
+      "content": "Wondering what companies for programmatic jobs you guys have or had previously that were remote and aren’t very micromanaged. Feel like my current job is very much micromanaged and limited.",
+      "num_comments": 2,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Realistic-Focus-8254",
+          "body": "I work at a remote indie agency. I’m a lead of the programmatic team and I’m pretty much my own boss. The working hours can be a lot longer though due to the amount of shared responsibilities within different teams since the company is small. ",
+          "score": 1,
+          "created_utc": 1798532604.0
+        },
+        {
+          "author": "Pure_Energy548",
+          "body": "I work at a fully remote DSP, and I was fine until my more recent manager who came in as a new hire from another DSP. My previous managers had been at long tenure at the company and were not micromanagers.  ",
+          "score": 1,
+          "created_utc": 1798539210.0
+        }
+      ]
     }
   ]
 }
