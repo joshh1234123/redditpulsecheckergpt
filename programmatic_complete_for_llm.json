@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-31T02:05:04.385343+00:00",
-    "total_posts": 2207,
+    "scrape_date": "2026-12-31T09:41:22.432666+00:00",
+    "total_posts": 2208,
     "total_comments": 10789
   },
   "discussions": [
@@ -97021,6 +97021,20 @@
           "created_utc": 1798539210.0
         }
       ]
+    },
+    {
+      "id": "1yxy45j",
+      "title": "For those who have worked with multiple DSPs, what was the biggest reason for switching from one programmatic advertising platform to another?",
+      "author": "Flat_Program697",
+      "score": 1,
+      "url": "/r/AdTechEngineering/comments/1yxy3q8/what_makes_advertisers_switch_from_one_dsp_to/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yxy45j/for_those_who_have_worked_with_multiple_dsps_what/",
+      "created_utc": 1798701973.0,
+      "content": "",
+      "num_comments": 0,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": []
     }
   ]
 }
