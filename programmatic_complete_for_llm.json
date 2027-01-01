@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2027-01-01T12:01:23.607120+00:00",
-    "total_posts": 2209,
-    "total_comments": 10792
+    "scrape_date": "2027-01-01T20:13:25.287254+00:00",
+    "total_posts": 2210,
+    "total_comments": 10805
   },
   "discussions": [
     {
@@ -97066,6 +97066,99 @@
           "body": "Identify your audience and select from a drop down on audience segments available. Need more scale? Add more segments or loosen up other targeting like brand safety, frequency caps, geo and all that. \n\nVery high level but hopefully makes sense. ",
           "score": 1,
           "created_utc": 1798768148.0
+        }
+      ]
+    },
+    {
+      "id": "1yyzj2u",
+      "title": "2 years in digital marketing. Is programmatic worth moving into for the next 10 years?",
+      "author": "Intelligent_Crew_470",
+      "score": 0,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yyzj2u/2_years_in_digital_marketing_is_programmatic/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yyzj2u/2_years_in_digital_marketing_is_programmatic/",
+      "created_utc": 1798824199.0,
+      "content": "Hi all, I’m based in India and have 2 years of experience in digital marketing. I’m thinking of moving into programmatic advertising and would love advice from people already in it.\n\n1. What salary packages are realistic for someone switching at this level?\n2. How do you see programmatic changing over the next 10 years, especially with AI?\n3. Which skills or platforms should I learn first (DV360, The Trade Desk, Amazon DSP)?\n4. Which companies or roles offer good growth?\n\nHonest experiences are welcome, including the downsides. Thanks!",
+      "num_comments": 13,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Physical-Table-3685",
+          "body": "I'd learn DV360 first if you're aiming at agency roles, as it's still the one I see asked for most often. The day-to-day is less glamorous than it sounds though, with a lot of pacing checks and troubleshooting why delivery's dropped.",
+          "score": 4,
+          "created_utc": 1798827427.0
+        },
+        {
+          "author": "Just_Aardvark_9965",
+          "body": "Hii\nBeen in this field for 5.5 years and based in India \n1. For 2 years of experience you can expect somewhere around 8 LPA. +/- 2 lacs \n2. Kinda dying field because AI is coming for us too and in future AI will setup the campaigns as well. Only managerial or higher posts will be relevant \n3. DV360 and TTD (for CTV specially) are important. You should also hone your skills on Amazon DSP as well. Because at the end of the day companies and managers know that platform learning in our field can be easy so it's all about the Programmatic crux eco system which you should know by heart and some experience. Though yes, knowing how to workaround your DSP can definitely give you good bonus points.\n4. From what I've seen there are Agencies and Ad Tech companies. Work in agency is limited and there's a ceiling to it. Relatively Ad Tech companies give better growth opportunity and salary as well. You can also jump towards advertiser side as they also require digital advertising guys. \n\nForm what I feel and please take it with a pinch of salt because I can wrong as well in my thought process - I feel in our field i.e., programmatic, sales and client facing roles will have relatively long future compared to the operations guy (one who sets up, optimizes and reports the campaign)",
+          "score": 3,
+          "created_utc": 1798828215.0
+        },
+        {
+          "author": "Tiny-Rich-9840",
+          "body": "Any one and everyone from India is now a digital marketing guru. You can start your quackery on linkedin and get someone to give you a dv360 seat.",
+          "score": 1,
+          "created_utc": 1798827718.0
+        },
+        {
+          "author": "aggarwalankur5",
+          "body": "tey Yahoo dsp too, it is in demand",
+          "score": -3,
+          "created_utc": 1798826489.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "That's really helpful, thank you. I'll look at DV360 first. How did you learn it without access to a live account, and where can the role grow after a couple of years of pacing and troubleshooting?",
+          "score": 1,
+          "created_utc": 1798827984.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "Thank you, this is really useful. Does the ₹8 LPA estimate apply to someone switching from general digital marketing? And how would you suggest moving into a client-facing role at an ad tech company: start in operations first, or apply directly?",
+          "score": 1,
+          "created_utc": 1798828665.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "Thanks for the tip! Are you seeing Yahoo DSP demand in India or elsewhere? And would you learn it before DV360 or The Trade Desk?",
+          "score": 0,
+          "created_utc": 1798826626.0
+        },
+        {
+          "author": "Just_Aardvark_9965",
+          "body": "If you are not originally from programmatic then certain things come into play.\nGetting into programmatic is slightly difficult but not impossible.\n\nThen comes your current salary - You can expect 30% minimum or else you can trade your salary expectation to just get entry into programmatic. \n\nAlso where do you stay in India holds the cards as opportunities in Mumbai, Bangalore, Delhi are quite higher than let's say North East India or south maybe. \n\nSo I am sorry but there's no clear answer 😅.\n\nLastly, about the ad Tech - Companies in the north I've seen give opportunity to new people in advance tech and as you grow in the domain and have much more responsibilities you can jump into bigger and tech companies by giving interviews. For client facing you can start with let's say Campaign Manager --> Account Manager --> Customer Success Manager/CXO. ",
+          "score": 1,
+          "created_utc": 1798828939.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "No need to apologise, this really helps. I'm currently with Cognizant in Hyderabad, working for its client Google. I'm open to a smaller raise to get into programmatic. Which ad tech companies would you suggest for someone making this switch? And is Hyderabad a good place to start, or would Bangalore be much better?",
+          "score": 1,
+          "created_utc": 1798829653.0
+        },
+        {
+          "author": "Just_Aardvark_9965",
+          "body": "Thanks for letting me know. \n\nFirst of all I would suggest get out of service based companies like Cognizant and Accenture (I used to work in Accenture hence the mention) \n\nTry to get into Agencies as Ad Tech company won't be able to hire you directly from Cognizant. \nAgencies like OMD, Publicis, WPP & Dentsu (though Dentsu has its other challenges who h I am open to tell you after this topic). \n\nCity wise I would say Bangalore holds the edge compared to Hyderabad. \nI've seen even on LinkedIn that oppertunities are there in Bangalore even in small to mid scale agencies hence I would say tilt is heavier towards Bangalore in Bangalore vs Hyderabad. ",
+          "score": 1,
+          "created_utc": 1798830251.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "Thanks, this is really helpful. I'd love to ask a few follow-up questions, but I'm not able to DM you. Could you please DM me when you get a chance? No rush, and thanks again!",
+          "score": 1,
+          "created_utc": 1798830636.0
+        },
+        {
+          "author": "Just_Aardvark_9965",
+          "body": "Not sure why you can't dm me but thanks for letting me know 😅.\nI'll send you a dm ",
+          "score": 1,
+          "created_utc": 1798830738.0
+        },
+        {
+          "author": "Intelligent_Crew_470",
+          "body": "Thank you so much, I really appreciate it. I'll keep an eye out for your message 😊",
+          "score": 1,
+          "created_utc": 1798830808.0
         }
       ]
     }
