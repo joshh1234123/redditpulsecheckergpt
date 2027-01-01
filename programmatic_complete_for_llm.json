@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Reddit r/programmatic",
-    "scrape_date": "2026-12-31T23:00:37.463431+00:00",
-    "total_posts": 2208,
-    "total_comments": 10789
+    "scrape_date": "2027-01-01T03:38:47.184480+00:00",
+    "total_posts": 2209,
+    "total_comments": 10792
   },
   "discussions": [
     {
@@ -97035,6 +97035,39 @@
       "over_18": false,
       "link_flair_text": null,
       "comments": []
+    },
+    {
+      "id": "1yyi0op",
+      "title": "Curious about audience targeting strategies in programmatic ads",
+      "author": "Sienna_Ferris770",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yyi0op/curious_about_audience_targeting_strategies_in/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yyi0op/curious_about_audience_targeting_strategies_in/",
+      "created_utc": 1798763418.0,
+      "content": "",
+      "num_comments": 3,
+      "over_18": false,
+      "link_flair_text": null,
+      "comments": [
+        {
+          "author": "Brokeadults",
+          "body": "What about it lol. A bit more context would be great ",
+          "score": 7,
+          "created_utc": 1798763692.0
+        },
+        {
+          "author": "Significant-Act-3900",
+          "body": "Why?",
+          "score": 1,
+          "created_utc": 1798766968.0
+        },
+        {
+          "author": "Crazy_Cat_Dude2",
+          "body": "Identify your audience and select from a drop down on audience segments available. Need more scale? Add more segments or loosen up other targeting like brand safety, frequency caps, geo and all that. \n\nVery high level but hopefully makes sense. ",
+          "score": 1,
+          "created_utc": 1798768148.0
+        }
+      ]
     }
   ]
 }

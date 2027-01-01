@@ -130,6 +130,11 @@
       "month": "2026-12",
       "count": 41,
       "meta_file": "2026-12.json"
+    },
+    {
+      "month": "2027-01",
+      "count": 1,
+      "meta_file": "2027-01.json"
     }
   ]
 }
