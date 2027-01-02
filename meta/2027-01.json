@@ -29,6 +29,21 @@
       "link_flair_text": null,
       "thread_id": "1yyzj2u",
       "thread_path": "1yyzj2u.json"
+    },
+    {
+      "id": "1yz53v4",
+      "title": "Script or Method for improving Supply",
+      "author": "ladipn",
+      "score": 1,
+      "url": "https://www.reddit.com/r/programmatic/comments/1yz53v4/script_or_method_for_improving_supply/",
+      "permalink": "https://www.reddit.com/r/programmatic/comments/1yz53v4/script_or_method_for_improving_supply/",
+      "created_utc": 1798838258.0,
+      "content": "Hi folks,\n\nI'm trying to build a lightweight script or workflow to flag MFA and low-quality display inventory using standard DV360 exports (currently running in Google Sheets / Apps Script).\n\nThe problem I'm hitting is that standard metrics like viewability, CTR, and avg. viewable time tell me very little about the actual site. My current script compares domains against cohort medians (device, size, country, environment, etc.) and tracks weekly persistence, yet on a real export it only flagged one URL for removal and deemed over 85% of spend \"sound\".\n\nGiven how much junk we all know sits in open programmatic pipes, it feels like I'm grading bad sites on a curve set by other bad sites (and MFA sites are built to pass basic viewability anyway).\n\nThat said, I'm not trying to replace IAS or DoubleVerify. I'm just looking for a practical in-house starting point to surface the right \"smoke\" for review, or to help narrow down SSPs and allowlists.\n\nFor anyone tackling this in-house with DV360 data:  \n\\- Are there specific native metrics or combinations you've found actually catch MFA or arbitrage (e.g. Authorized Seller State, Unique Reach frequency, conversion dead zones)?  \n\\- Do you bother trying to score and blocklist individual domains, or go straight to SSP consolidation and inclusion lists?  \n\\- Has anyone tried automating the manual browser \"eyeball test\" on top-spend domains using an AI browser agent?\n\nAny pointers on what I'm missing would be much appreciated.",
+      "num_comments": 1,
+      "over_18": false,
+      "link_flair_text": null,
+      "thread_id": "1yz53v4",
+      "thread_path": "1yz53v4.json"
     }
   ]
 }
